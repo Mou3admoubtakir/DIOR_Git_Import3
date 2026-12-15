@@ -1,0 +1,9 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZFI_I_ACDOCA_SEL",
+      "ZFI_I_TVARVC_BASIC",
+      "MATDOC"
+    ]
+  }
+}

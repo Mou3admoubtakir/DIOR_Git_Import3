@@ -1,0 +1,11 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZFI_I_TURNOVER_DOL_PERC"
+    ],
+    "ASSOCIATED": [
+      "I_COMPANYCODE",
+      "ZFI_VENCUST_VH"
+    ]
+  }
+}

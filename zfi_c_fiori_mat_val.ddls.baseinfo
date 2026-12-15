@@ -1,0 +1,17 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "A902",
+      "A904",
+      "KONP",
+      "MARA",
+      "MBEW",
+      "MLHD",
+      "MLIT",
+      "T001K",
+      "T001W",
+      "TVARVC",
+      "NSDM_V_MSEG"
+    ]
+  }
+}

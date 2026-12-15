@@ -1,0 +1,8 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZFI_I_RDC_COMPANYCODE",
+      "T001K"
+    ]
+  }
+}

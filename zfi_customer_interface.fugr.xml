@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_FUGR" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <AREAT>ZFI_CUSTOMER_INTERFACE</AREAT>
+   <INCLUDES>
+    <SOBJ_NAME>LZFI_CUSTOMER_INTERFACETOP</SOBJ_NAME>
+    <SOBJ_NAME>SAPLZFI_CUSTOMER_INTERFACE</SOBJ_NAME>
+   </INCLUDES>
+   <FUNCTIONS>
+    <item>
+     <FUNCNAME>Z_FI_CUSTOMER_ADDRESS_CHANGE</FUNCNAME>
+     <REMOTE_CALL>R</REMOTE_CALL>
+     <SHORT_TEXT>Z_FI_CUSTOMER_ADDRESS_CHANGE</SHORT_TEXT>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>I_BUSINESSPARTNER</PARAMETER>
+       <TYP>BAPIBUS1006_HEAD-BPARTNER</TYP>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>I_ADDRESSGUID</PARAMETER>
+       <TYP>BUT020-GUID</TYP>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>IS_ADDRESSDATA</PARAMETER>
+       <TYP>BAPIBUS1006_ADDRESS</TYP>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>IS_ADDRESSDATA_X</PARAMETER>
+       <TYP>BAPIBUS1006_ADDRESS_X</TYP>
+      </RSIMP>
+     </IMPORT>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>I_BUSINESSPARTNER</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Business Partner Number</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>I_ADDRESSGUID</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>UUID in character form</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>IS_ADDRESSDATA</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>SAP BP: BAPI Structure for Address Data</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>IS_ADDRESSDATA_X</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>SAP BP: BAPI Structure for Address Data; Update Bar</STEXT>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+   </FUNCTIONS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

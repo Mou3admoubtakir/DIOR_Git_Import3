@@ -1,0 +1,7 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZFI_I_ASSETSUPERNUM"
+    ]
+  }
+}

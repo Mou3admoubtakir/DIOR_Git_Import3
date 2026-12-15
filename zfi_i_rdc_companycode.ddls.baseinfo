@@ -1,0 +1,8 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZFI_I_TVARVC_BASIC",
+      "T001K"
+    ]
+  }
+}

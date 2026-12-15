@@ -1,0 +1,3 @@
+FUNCTION-POOL ZFI_DMEE_USVENDORINFO.        "MESSAGE-ID ..
+
+* INCLUDE LZFI_DMEE_USVENDORINFOD...         " Local class definition

@@ -1,0 +1,9 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "I_BUSINESSPARTNER",
+      "I_BUSINESSPARTNER_TO_BP_ROLE",
+      "ZPARAMETERS"
+    ]
+  }
+}

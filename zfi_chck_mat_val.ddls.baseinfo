@@ -1,0 +1,8 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZFI_I_TRANSFER",
+      "ZFI_PVG2_MAT_VAL"
+    ]
+  }
+}

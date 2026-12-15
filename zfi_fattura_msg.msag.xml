@@ -1,0 +1,796 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca IdPaese</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca IdCodice</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca ProgressivoInvio</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca FormatoTrasmissione</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca CodiceDestinatario</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca PECDestinatario</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca RegimeFiscale</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Indirizzo</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca CAP</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Comune</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca IdPaese</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>012</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Indirizzo</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>013</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca CAP</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>014</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca TipoDocumento</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>015</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Divisa</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>016</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Data</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>017</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca TipoRitenuta</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>018</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Numero</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>019</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca ImportoRitenuta</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>020</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca AliquotaRitenuta</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>021</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca CausalePagamento</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>022</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca BolloVirtuale (SI)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>023</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca ImportoBollo (2.00-)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>024</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca NumeroLinea</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>025</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca NumeroLinea &amp; CodiceTipo &apos;PROPRIETARIO&apos;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>026</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca NumeroLinea &amp; CodiceValore  &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>027</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Descrizione</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>028</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca PrezzoUnitario</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>029</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca PrezzoTotale</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>030</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca AliquotaIVA</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>031</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Ritenuta</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>032</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca ImponibileImporto</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>033</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Imposta</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>034</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca CondizioniPagamento</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>035</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca ModalitaPagamento</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>036</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca ImportoPagamento</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>037</MSGNR>
+     <TEXT>No data found on entered selection</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>038</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca CausalePagamento</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>039</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Nazione</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>040</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca IdCodice</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>041</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Quantita</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>042</MSGNR>
+     <TEXT>Completare la compilazione dei seguenti campi SAP</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>043</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Importo</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>044</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca TipoDato</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>045</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca RiferimentoTesto</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>046</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca RiferimentoNumero</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>047</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca RiferimentoData</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>048</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Natura</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>049</MSGNR>
+     <TEXT>Selezionare almeno una riga</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>050</MSGNR>
+     <TEXT>Nessun dato trovato sulla selezione inserita</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>051</MSGNR>
+     <TEXT>La selezione non deve contenere documenti già inviati a SDI</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>052</MSGNR>
+     <TEXT>Non è possibile selezionare più di una riga</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+     <MSGNR>053</MSGNR>
+     <TEXT>Codice Societá non valido</TEXT>
+    </T100>
+   </T100>
+   <I18N_LANGS>
+    <LANGU>N</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <T100T>
+    <T100T>
+     <SPRSL>N</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+    </T100T>
+    <T100T>
+     <SPRSL>S</SPRSL>
+     <ARBGB>ZFI_FATTURA_MSG</ARBGB>
+    </T100T>
+   </T100T>
+   <T100_TEXTS>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>001</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca IdPaese</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>002</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca IdCodice</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>003</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca ProgressivoInvio</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>004</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca FormatoTrasmissione</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>005</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca CodiceDestinatario</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>006</MSGNR>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>007</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca RegimeFiscale</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>008</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Indirizzo</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>009</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca CAP</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>010</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Comune</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>011</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca IdPaese</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>012</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Indirizzo</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>013</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca CAP</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>014</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca TipoDocumento</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>015</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Divisa</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>016</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Data</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>017</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca TipoRitenuta</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>018</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Numero</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>019</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca ImportoRitenuta</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>020</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca AliquotaRitenuta</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>021</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca CausalePagamento</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>022</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca BolloVirtuale (SI)</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>023</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca ImportoBollo (2.00-)</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>024</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca NumeroLinea</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>025</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca NumeroLinea &amp; CodiceTipo &apos;PROPRIETARIO&apos;</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>026</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca NumeroLinea &amp; CodiceValore  &amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>027</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Descrizione</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>028</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca PrezzoUnitario</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>029</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca PrezzoTotale</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>030</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca AliquotaIVA</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>031</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Ritenuta</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>032</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca ImponibileImporto</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>033</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Imposta</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>034</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca CondizioniPagamento</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>035</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca ModalitaPagamento</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>036</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca ImportoPagamento</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>037</MSGNR>
+     <TEXT>No data found on entered selection</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>038</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca CausalePagamento</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>001</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca IdPaese</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>002</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca IdCodice</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>003</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca ProgressivoInvio</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>004</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca FormatoTrasmissione</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>005</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca CodiceDestinatario</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>006</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca PECDestinatario</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>007</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca RegimeFiscale</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>008</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Indirizzo</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>009</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca CAP</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>010</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Comune</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>011</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca IdPaese</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>012</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Indirizzo</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>013</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca CAP</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>014</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca TipoDocumento</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>015</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Divisa</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>016</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Data</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>017</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca TipoRitenuta</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>018</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Numero</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>019</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca ImportoRitenuta</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>020</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca AliquotaRitenuta</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>021</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca CausalePagamento</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>022</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca BolloVirtuale (SI)</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>023</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca ImportoBollo (2.00-)</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>024</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca NumeroLinea</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>025</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca NumeroLinea &amp; CodiceTipo &apos;PROPRIETARIO&apos;</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>026</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca NumeroLinea &amp; CodiceValore  &amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>027</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Descrizione</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>028</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca PrezzoUnitario</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>029</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca PrezzoTotale</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>030</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca AliquotaIVA</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>031</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Ritenuta</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>032</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca ImponibileImporto</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>033</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Imposta</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>034</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca CondizioniPagamento</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>035</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca ModalitaPagamento</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>036</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca ImportoPagamento</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>037</MSGNR>
+     <TEXT>No data found on entered selection</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>038</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca CausalePagamento</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>039</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Nazione</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>040</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca IdCodice</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>041</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Quantita</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>042</MSGNR>
+     <TEXT>Completare la compilazione dei seguenti campi SAP</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>043</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Importo</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>044</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca TipoDato</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>045</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca RiferimentoTesto</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>046</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca RiferimentoNumero</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>047</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca RiferimentoData</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>048</MSGNR>
+     <TEXT>Numero Documento &amp;: Manca Natura</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>049</MSGNR>
+     <TEXT>Selezionare almeno una riga</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>050</MSGNR>
+     <TEXT>Nessun dato trovato sulla selezione inserita</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>051</MSGNR>
+     <TEXT>La selezione non deve contenere documenti già inviati a SDI</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>052</MSGNR>
+     <TEXT>Non è possibile selezionare più di una riga</TEXT>
+    </item>
+   </T100_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

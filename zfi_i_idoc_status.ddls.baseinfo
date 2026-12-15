@@ -1,0 +1,8 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "DD07T",
+      "EDIDS"
+    ]
+  }
+}

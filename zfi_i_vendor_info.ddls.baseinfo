@@ -1,0 +1,16 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "BNKA",
+      "FARP_PAYT_RSN_TX",
+      "LFA1",
+      "LFB1",
+      "LFBK",
+      "LFM1",
+      "T002T",
+      "T005U",
+      "T042H",
+      "TIBAN"
+    ]
+  }
+}

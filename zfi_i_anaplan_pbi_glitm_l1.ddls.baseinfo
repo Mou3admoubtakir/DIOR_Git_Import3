@@ -1,0 +1,20 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "I_ACCOUNTINGDOCUMENT",
+      "I_COSTCENTER",
+      "I_FUNCTIONALAREATEXT",
+      "I_PRODUCT",
+      "I_PROFITCENTER",
+      "I_PURCHASEORDER",
+      "I_PURCHASEORDERITEM",
+      "I_PURCHASEORDERSCHEDULELINE",
+      "I_SEGMENTTEXT",
+      "I_SUPPLIER",
+      "ZFI_I_ACCDOC_REF",
+      "ZFI_I_ANAPLAN_PBI_SYRUS_NAT",
+      "ACDOCA",
+      "ANLZ"
+    ]
+  }
+}

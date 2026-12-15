@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SXCI" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <SXCI>
+    <IMPLEMENTATION_DATA>
+     <IMP_NAME>ZFI_ENH_GAAP_EE_CUST</IMP_NAME>
+     <TEXT>Depreciation Method X - 50 % 1st year for period control 1</TEXT>
+     <IMP_CLASS>ZCL_IM_FI_ENH_GAAP_EE_CUST</IMP_CLASS>
+     <EXIT_NAME>FAA_EE_CUSTOMER</EXIT_NAME>
+     <INTER_NAME>IF_EX_FAA_EE_CUSTOMER</INTER_NAME>
+     <ACTIVE>X</ACTIVE>
+    </IMPLEMENTATION_DATA>
+   </SXCI>
+  </asx:values>
+ </asx:abap>
+</abapGit>

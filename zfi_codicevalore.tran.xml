@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_TRAN" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <TSTC>
+    <TCODE>ZFI_CODICEVALORE</TCODE>
+    <CINFO>Ag==</CINFO>
+   </TSTC>
+   <TSTCC>
+    <TCODE>ZFI_CODICEVALORE</TCODE>
+   </TSTCC>
+   <TSTCT>
+    <SPRSL>E</SPRSL>
+    <TCODE>ZFI_CODICEVALORE</TCODE>
+    <TTEXT>Table Maintenance for Codice Valore</TTEXT>
+   </TSTCT>
+   <TSTCP>
+    <TCODE>ZFI_CODICEVALORE</TCODE>
+    <PARAM>/*SM30 UPDATE=X;VIEWNAME=ZFI_CODICEVALORE;</PARAM>
+   </TSTCP>
+   <I18N_TPOOL>
+    <TSTCT>
+     <SPRSL>N</SPRSL>
+     <TTEXT>Table Maintenance for Codice Valore</TTEXT>
+    </TSTCT>
+    <TSTCT>
+     <SPRSL>S</SPRSL>
+     <TTEXT>Table Maintenance for Codice Valore</TTEXT>
+    </TSTCT>
+   </I18N_TPOOL>
+  </asx:values>
+ </asx:abap>
+</abapGit>

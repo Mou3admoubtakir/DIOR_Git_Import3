@@ -1,0 +1,12 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZALLCA015T_01",
+      "ZCORFI006T_CMCC",
+      "ZCORFI006T_CMND",
+      "ZCORFI006T_GLNAT",
+      "ZCORFI006T_USACC",
+      "FGLV_FAGLFLEXA"
+    ]
+  }
+}

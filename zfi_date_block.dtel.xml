@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZFI_DATE_BLOCK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZFI_DATE_BLOCK</DOMNAME>
+    <HEADLEN>33</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>33</SCRLEN3>
+    <DDTEXT>Date block (multiple of 3 months)</DDTEXT>
+    <REPTEXT>Date block (multiple of 3 months)</REPTEXT>
+    <SCRTEXT_S>Date Block</SCRTEXT_S>
+    <SCRTEXT_M>Date Block</SCRTEXT_M>
+    <SCRTEXT_L>Date block (multiple of 3 months)</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>F</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Bloc date (multiple de 3 mois)</DDTEXT>
+     <REPTEXT>Bloc date (multiple de 3 mois)</REPTEXT>
+     <SCRTEXT_S>Bloc date</SCRTEXT_S>
+     <SCRTEXT_M>Bloc date</SCRTEXT_M>
+     <SCRTEXT_L>Bloc date (multiple de 3 mois)</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

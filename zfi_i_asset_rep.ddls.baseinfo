@@ -1,0 +1,11 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZFI_I_ASSETVALUE",
+      "ANKT",
+      "ANLA",
+      "ANLZ",
+      "T499S"
+    ]
+  }
+}

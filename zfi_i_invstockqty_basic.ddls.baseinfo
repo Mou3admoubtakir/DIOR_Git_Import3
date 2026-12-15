@@ -1,0 +1,7 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "NSDM_E_MCHB"
+    ]
+  }
+}

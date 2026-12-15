@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZFI_I_A902_KONP",
+      "ZFI_I_A902_KONP_CNTYRDC",
+      "ZFI_PVG2_MAT_VAL",
+      "ZSD_I_TVARVC_BASIC"
+    ]
+  }
+}

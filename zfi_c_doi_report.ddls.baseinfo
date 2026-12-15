@@ -1,0 +1,7 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZFI_DOL_CUBE"
+    ]
+  }
+}

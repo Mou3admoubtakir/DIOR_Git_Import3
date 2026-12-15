@@ -1,0 +1,1493 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZFI</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+    <STEXT>Messages FI</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>Plusieurs factures pour cet identifiant : &amp;1.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>Aucune facture pour cet identifiant : &amp;1.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>Pièce &amp;1 est déjà débloquée.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>Account&amp;1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>GL Account &amp;1  is not maintained in ZCO014T_GLNATR</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>Account &amp;1 of Nature &amp;2 is not authorized with destination &amp;3</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>&amp;1 : &amp;2 is not valid.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>&amp;1 is not valid.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>&amp;1 : &amp;2 and &amp;3 chosen do not match.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>No Definition for &amp;1 Structure on &amp;2 , please define Structure.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>No Definition for &amp;1 Structure on &amp;2 and &amp;3 , please define Structure.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>012</MSGNR>
+     <TEXT>No LSMW defined for &amp;1 and &amp;2. please define lSMW to be used.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>013</MSGNR>
+     <TEXT>No mapping was performed before run LSMW.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>014</MSGNR>
+     <TEXT>There were errors during mapping process.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>015</MSGNR>
+     <TEXT>Mapping was performed correctly.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>016</MSGNR>
+     <TEXT>No output file name selected, file will be saved on system.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>017</MSGNR>
+     <TEXT>Function module &amp;1 does not exist.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>018</MSGNR>
+     <TEXT>Vendor &amp;1 does not exist in company &amp;2.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>019</MSGNR>
+     <TEXT>Vendor account group does not exist for vendor &amp;1.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>020</MSGNR>
+     <TEXT>Vendor number does not exist.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>021</MSGNR>
+     <TEXT>Account &amp;1 already adjusted on &amp;2 for company code &amp;3</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>022</MSGNR>
+     <TEXT>Vendor contains more than one account. Choose a partner bank type.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>023</MSGNR>
+     <TEXT>Please check GUI number &amp;1 in assignment</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>024</MSGNR>
+     <TEXT>Please check the VAT reguist. of vendor &amp;1 in ref.1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>025</MSGNR>
+     <TEXT>Please check the GUI issed date &amp;1 in baseline date</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>026</MSGNR>
+     <TEXT>Please check the format type &amp;1 in ref.2</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>027</MSGNR>
+     <TEXT>Please fill in internal order number in &quot;Order&quot;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>028</MSGNR>
+     <TEXT>Vendor has several bank accounts. Choose a payment method.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>029</MSGNR>
+     <TEXT>Renseigner un trading partner pour ce compte. Choisir type doc ZB/ZC</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>030</MSGNR>
+     <TEXT>Le trading partner &amp;1 est bloqué pour comptabilisation</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>031</MSGNR>
+     <TEXT>SCB indicator is Mandatory for International Vendors</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>032</MSGNR>
+     <TEXT>Posting &amp; &amp; &amp; is already created</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>033</MSGNR>
+     <TEXT>Veuillez renseigner le montant de base de la déclaration d&apos;honoraires</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>034</MSGNR>
+     <TEXT>General account &amp; not authorized for VAT code &amp;, please check data</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>050</MSGNR>
+     <TEXT>Country Key is not maintained in table ZPATH</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>051</MSGNR>
+     <TEXT>Please correct the logical path in either table ZPATH &amp;1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>053</MSGNR>
+     <TEXT>No data found on entered selection</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>054</MSGNR>
+     <TEXT>Nature not found for GL &amp;1. Please correct mapping tables.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>055</MSGNR>
+     <TEXT>An entry is required in Functional Area field for account &amp;1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>056</MSGNR>
+     <TEXT>Entry &amp;1 does not exist. Check field &amp;2.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>057</MSGNR>
+     <TEXT>PO &amp;1 quantity does not match the invoice quantity</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>058</MSGNR>
+     <TEXT>Missing PO for the DeliveryIndex &amp;1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>059</MSGNR>
+     <TEXT>The document type KA is reserved only for Down Payment flow.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>060</MSGNR>
+     <TEXT>Deposit Creation Check. Original FI Posting not found.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>061</MSGNR>
+     <TEXT>Security Duplicate Check. Duplicate found under &amp;1 &amp;2 &amp;3.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>062</MSGNR>
+     <TEXT>IDoc &amp; created.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>063</MSGNR>
+     <TEXT>Input for ME_PO_PRICE_SIMULATION can’t be determined,Field &amp;1 : no result</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>064</MSGNR>
+     <TEXT>No valid price found for material &amp;1 for the configured pricing condition</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>065</MSGNR>
+     <TEXT>PO price simulation failed for material &amp;1.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>066</MSGNR>
+     <TEXT>No Document Type Code found in the table.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>067</MSGNR>
+     <TEXT>Document Type is DPAY. AP posts it manually.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>068</MSGNR>
+     <TEXT>Supplier Code could not be found.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>069</MSGNR>
+     <TEXT>Company Code could not be found.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <MSGNR>070</MSGNR>
+     <TEXT>PO Number &amp;1 is not valid.</TEXT>
+    </T100>
+   </T100>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <T100T>
+    <T100T>
+     <SPRSL>F</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <STEXT>Messages FI</STEXT>
+    </T100T>
+    <T100T>
+     <SPRSL>I</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <STEXT>Messages FI</STEXT>
+    </T100T>
+    <T100T>
+     <SPRSL>J</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <STEXT>Messages FI</STEXT>
+    </T100T>
+    <T100T>
+     <SPRSL>N</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <STEXT>Messages FI</STEXT>
+    </T100T>
+    <T100T>
+     <SPRSL>S</SPRSL>
+     <ARBGB>ZFI</ARBGB>
+     <STEXT>Messages FI</STEXT>
+    </T100T>
+   </T100T>
+   <T100_TEXTS>
+    <item>
+     <SPRSL>1</SPRSL>
+     <MSGNR>005</MSGNR>
+     <TEXT>GL Account &amp;1  is not maintained in ZCO014T_GLNATR</TEXT>
+    </item>
+    <item>
+     <SPRSL>1</SPRSL>
+     <MSGNR>006</MSGNR>
+     <TEXT>Account &amp;1 of Nature &amp;2 is not authorized with destination &amp;3</TEXT>
+    </item>
+    <item>
+     <SPRSL>1</SPRSL>
+     <MSGNR>007</MSGNR>
+     <TEXT>&amp;1 : &amp;2 is not valid.</TEXT>
+    </item>
+    <item>
+     <SPRSL>1</SPRSL>
+     <MSGNR>008</MSGNR>
+     <TEXT>&amp;1 is not valid.</TEXT>
+    </item>
+    <item>
+     <SPRSL>1</SPRSL>
+     <MSGNR>009</MSGNR>
+     <TEXT>&amp;1 : &amp;2 and &amp;3 chosen do not match.</TEXT>
+    </item>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>005</MSGNR>
+     <TEXT>GL Account &amp;1  is not maintained in ZCO014T_GLNATR</TEXT>
+    </item>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>006</MSGNR>
+     <TEXT>Account &amp;1 of Nature &amp;2 is not authorized with destination &amp;3</TEXT>
+    </item>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>007</MSGNR>
+     <TEXT>&amp;1 : &amp;2 is not valid.</TEXT>
+    </item>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>008</MSGNR>
+     <TEXT>&amp;1 is not valid.</TEXT>
+    </item>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>009</MSGNR>
+     <TEXT>&amp;1 : &amp;2 and &amp;3 chosen do not match.</TEXT>
+    </item>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>010</MSGNR>
+     <TEXT>No Definition for &amp;1 Structure on &amp;2 , please define Structure.</TEXT>
+    </item>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>011</MSGNR>
+     <TEXT>No Definition for &amp;1 Structure on &amp;2 and &amp;3 , please define Structure.</TEXT>
+    </item>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>012</MSGNR>
+     <TEXT>No LSMW defined for &amp;1 and &amp;2. please define lSMW to be used.</TEXT>
+    </item>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>013</MSGNR>
+     <TEXT>No mapping was performed before run LSMW.</TEXT>
+    </item>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>014</MSGNR>
+     <TEXT>There were errors during mapping process.</TEXT>
+    </item>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>015</MSGNR>
+     <TEXT>Mapping was performed correctly.</TEXT>
+    </item>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>016</MSGNR>
+     <TEXT>No output file name selected, file will be saved on system.</TEXT>
+    </item>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>017</MSGNR>
+     <TEXT>Function module &amp;1 does not exist.</TEXT>
+    </item>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>018</MSGNR>
+     <TEXT>Vendor &amp;1 does not exist in company &amp;2.</TEXT>
+    </item>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>019</MSGNR>
+     <TEXT>Vendor account group does not exist for vendor &amp;1.</TEXT>
+    </item>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>020</MSGNR>
+     <TEXT>Vendor number does not exist.</TEXT>
+    </item>
+    <item>
+     <SPRSL>3</SPRSL>
+     <MSGNR>021</MSGNR>
+     <TEXT>Account &amp;1 already adjusted on &amp;2 for company code &amp;3</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>001</MSGNR>
+     <TEXT>Plusieurs factures pour cet identifiant : &amp;1.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>002</MSGNR>
+     <TEXT>Aucune facture pour cet identifiant : &amp;1.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>003</MSGNR>
+     <TEXT>Pièce &amp;1 est déjà débloquée.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>004</MSGNR>
+     <TEXT>Account&amp;1</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>005</MSGNR>
+     <TEXT>GL Account &amp;1  is not maintained in ZCO014T_GLNATR</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>006</MSGNR>
+     <TEXT>Account &amp;1 of Nature &amp;2 is not authorized with destination &amp;3</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>007</MSGNR>
+     <TEXT>&amp;1 : &amp;2 is not valid.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>008</MSGNR>
+     <TEXT>&amp;1 is not valid.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>009</MSGNR>
+     <TEXT>&amp;1  &amp;2 and &amp;3 chosen do not match.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>010</MSGNR>
+     <TEXT>No Definition for &amp;1 Structure on &amp;2 , please define Structure.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>011</MSGNR>
+     <TEXT>No Definition for &amp;1 Structure on &amp;2 and &amp;3 , please define Structure.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>012</MSGNR>
+     <TEXT>LSMW parameters are missing in the table ZALLCA015T_01</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>013</MSGNR>
+     <TEXT>No mapping was performed before run LSMW.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>014</MSGNR>
+     <TEXT>There were errors during mapping process.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>015</MSGNR>
+     <TEXT>Mapping was performed correctly.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>016</MSGNR>
+     <TEXT>No output file name selected, file will be saved on system.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>017</MSGNR>
+     <TEXT>Function module &amp;1 does not exist.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>018</MSGNR>
+     <TEXT>Vendor &amp;1 does not exist in company &amp;2.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>019</MSGNR>
+     <TEXT>Vendor account group does not exist for vendor &amp;1.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>020</MSGNR>
+     <TEXT>Vendor number does not exist.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>021</MSGNR>
+     <TEXT>Account &amp;1 already adjusted on &amp;2 for company code &amp;3</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>022</MSGNR>
+     <TEXT>Fournisseur contient plusieurs comptes bancaires. Choisir un RIB.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>023</MSGNR>
+     <TEXT>Please check GUI number</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>024</MSGNR>
+     <TEXT>Please check the VAT reguist. of vendor &amp;1 in ref.1</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>025</MSGNR>
+     <TEXT>Please check the GUI issed date &amp;1 in baseline date</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>026</MSGNR>
+     <TEXT>Please check the format type &amp;1 in ref.2</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>027</MSGNR>
+     <TEXT>Please fill in internal order number in &quot;Order&quot;</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>028</MSGNR>
+     <TEXT>Le Fournisseur est multi-RIB. Choisir un mode de paiement.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>029</MSGNR>
+     <TEXT>Renseigner un trading partner pour ce compte. Choisir type doc ZB/ZC</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>030</MSGNR>
+     <TEXT>Le trading partner &amp;1 est bloqué pour comptabilisation</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>031</MSGNR>
+     <TEXT>SCB indicator is Mandatory for International Vendors</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>032</MSGNR>
+     <TEXT>Pièce comptable pour COUPA &amp; &amp; &amp; déjà créée</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>033</MSGNR>
+     <TEXT>Veuillez renseigner le montant de base de la déclaration d&apos;honoraires</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>034</MSGNR>
+     <TEXT>Compte général &amp; non autorisé pour TVA &amp;, vérifier les données S.V.P.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>050</MSGNR>
+     <TEXT>Les principaux pays n&apos;est pas maintenue dans le tableau ZPATH</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>051</MSGNR>
+     <TEXT>Veuillez corriger le chemin logique dans l&apos;autre table ZPATH</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>053</MSGNR>
+     <TEXT>No data found on entered selection</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>001</MSGNR>
+     <TEXT>Plusieurs factures pour cet identifiant : &amp;1.</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>002</MSGNR>
+     <TEXT>Aucune facture pour cet identifiant : &amp;1.</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>003</MSGNR>
+     <TEXT>Pièce &amp;1 est déjà débloquée.</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>004</MSGNR>
+     <TEXT>Account&amp;1</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>005</MSGNR>
+     <TEXT>GL Account &amp;1  is not maintained in ZCO014T_GLNATR</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>006</MSGNR>
+     <TEXT>Account &amp;1 of Nature &amp;2 is not authorized with destination &amp;3</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>007</MSGNR>
+     <TEXT>&amp;1 : &amp;2 is not valid.</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>008</MSGNR>
+     <TEXT>&amp;1 is not valid.</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>009</MSGNR>
+     <TEXT>&amp;1 : &amp;2 and &amp;3 chosen do not match.</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>010</MSGNR>
+     <TEXT>No Definition for &amp;1 Structure on &amp;2 , please define Structure.</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>011</MSGNR>
+     <TEXT>No Definition for &amp;1 Structure on &amp;2 and &amp;3 , please define Structure.</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>012</MSGNR>
+     <TEXT>No LSMW defined for &amp;1 and &amp;2. please define lSMW to be used.</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>013</MSGNR>
+     <TEXT>No mapping was performed before run LSMW.</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>014</MSGNR>
+     <TEXT>There were errors during mapping process.</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>015</MSGNR>
+     <TEXT>Mapping was performed correctly.</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>016</MSGNR>
+     <TEXT>No output file name selected, file will be saved on system.</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>017</MSGNR>
+     <TEXT>Function module &amp;1 does not exist.</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>018</MSGNR>
+     <TEXT>Vendor &amp;1 does not exist in company &amp;2.</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>019</MSGNR>
+     <TEXT>Vendor account group does not exist for vendor &amp;1.</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>020</MSGNR>
+     <TEXT>Vendor number does not exist.</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>021</MSGNR>
+     <TEXT>Account &amp;1 already adjusted on &amp;2 for company code &amp;3</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>022</MSGNR>
+     <TEXT>Vendor contains more than one account. Choose a partner bank type.</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>023</MSGNR>
+     <TEXT>Please check GUI number &amp;1 in assignment</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>024</MSGNR>
+     <TEXT>Please check the VAT reguist. of vendor &amp;1 in ref.1</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>025</MSGNR>
+     <TEXT>Please check the GUI issed date &amp;1 in baseline date</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>026</MSGNR>
+     <TEXT>Please check the format type &amp;1 in ref.2</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>027</MSGNR>
+     <TEXT>Please fill in internal order number in &quot;Order&quot;</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>028</MSGNR>
+     <TEXT>Vendor has several bank accounts. Choose a payment method.</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>029</MSGNR>
+     <TEXT>Renseigner un trading partner pour ce compte. Choisir type doc ZB/ZC</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>030</MSGNR>
+     <TEXT>Le trading partner &amp;1 est bloqué pour comptabilisation</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>031</MSGNR>
+     <TEXT>SCB indicator is Mandatory for International Vendors</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>032</MSGNR>
+     <TEXT>Posting for COUPA &amp; &amp; &amp; is already created</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>033</MSGNR>
+     <TEXT>Veuillez renseigner le montant de base de la déclaration d&apos;honoraires</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>050</MSGNR>
+     <TEXT>Country Key is not maintained in table ZPATH</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>051</MSGNR>
+     <TEXT>Please correct the logical path in either table ZPATH &amp;1</TEXT>
+    </item>
+    <item>
+     <SPRSL>I</SPRSL>
+     <MSGNR>053</MSGNR>
+     <TEXT>No data found on entered selection</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>001</MSGNR>
+     <TEXT>Plusieurs factures pour cet identifiant : &amp;1.</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>002</MSGNR>
+     <TEXT>Aucune facture pour cet identifiant : &amp;1.</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>003</MSGNR>
+     <TEXT>Pièce &amp;1 est déjà débloquée.</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>004</MSGNR>
+     <TEXT>Account&amp;1</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>005</MSGNR>
+     <TEXT>GL Account &amp;1  is not maintained in ZCO014T_GLNATR</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>006</MSGNR>
+     <TEXT>Account &amp;1 of Nature &amp;2 is not authorized with destination &amp;3</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>007</MSGNR>
+     <TEXT>&amp;1 : &amp;2 is not valid.</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>008</MSGNR>
+     <TEXT>&amp;1 is not valid.</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>009</MSGNR>
+     <TEXT>&amp;1 : &amp;2 and &amp;3 chosen do not match.</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>010</MSGNR>
+     <TEXT>No Definition for &amp;1 Structure on &amp;2 , please define Structure.</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>011</MSGNR>
+     <TEXT>No Definition for &amp;1 Structure on &amp;2 and &amp;3 , please define Structure.</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>012</MSGNR>
+     <TEXT>No LSMW defined for &amp;1 and &amp;2. please define lSMW to be used.</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>013</MSGNR>
+     <TEXT>No mapping was performed before run LSMW.</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>014</MSGNR>
+     <TEXT>There were errors during mapping process.</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>015</MSGNR>
+     <TEXT>Mapping was performed correctly.</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>016</MSGNR>
+     <TEXT>No output file name selected, file will be saved on system.</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>017</MSGNR>
+     <TEXT>Function module &amp;1 does not exist.</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>018</MSGNR>
+     <TEXT>Vendor &amp;1 does not exist in company &amp;2.</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>019</MSGNR>
+     <TEXT>Vendor account group does not exist for vendor &amp;1.</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>020</MSGNR>
+     <TEXT>Vendor number does not exist.</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>021</MSGNR>
+     <TEXT>Account &amp;1 already adjusted on &amp;2 for company code &amp;3</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>022</MSGNR>
+     <TEXT>Vendor contains more than one account. Choose a partner bank type.</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>023</MSGNR>
+     <TEXT>Please check GUI number &amp;1 in assignment</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>024</MSGNR>
+     <TEXT>Please check the VAT reguist. of vendor &amp;1 in ref.1</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>025</MSGNR>
+     <TEXT>Please check the GUI issed date &amp;1 in baseline date</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>026</MSGNR>
+     <TEXT>Please check the format type &amp;1 in ref.2</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>027</MSGNR>
+     <TEXT>Please fill in internal order number in &quot;Order&quot;</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>028</MSGNR>
+     <TEXT>Vendor has several bank accounts. Choose a payment method.</TEXT>
+    </item>
+    <item>
+     <SPRSL>J</SPRSL>
+     <MSGNR>029</MSGNR>
+     <TEXT>Renseigner un trading partner pour ce compte</TEXT>
+    </item>
+    <item>
+     <SPRSL>M</SPRSL>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>M</SPRSL>
+     <MSGNR>005</MSGNR>
+     <TEXT>GL Account &amp;1  is not maintained in ZCO014T_GLNATR</TEXT>
+    </item>
+    <item>
+     <SPRSL>M</SPRSL>
+     <MSGNR>006</MSGNR>
+     <TEXT>Account &amp;1 of Nature &amp;2 is not authorized with destination &amp;3</TEXT>
+    </item>
+    <item>
+     <SPRSL>M</SPRSL>
+     <MSGNR>007</MSGNR>
+     <TEXT>&amp;1 : &amp;2 is not valid.</TEXT>
+    </item>
+    <item>
+     <SPRSL>M</SPRSL>
+     <MSGNR>008</MSGNR>
+     <TEXT>&amp;1 is not valid.</TEXT>
+    </item>
+    <item>
+     <SPRSL>M</SPRSL>
+     <MSGNR>009</MSGNR>
+     <TEXT>&amp;1 : &amp;2 and &amp;3 chosen do not match.</TEXT>
+    </item>
+    <item>
+     <SPRSL>M</SPRSL>
+     <MSGNR>010</MSGNR>
+     <TEXT>No Definition for &amp;1 Structure on &amp;2 , please define Structure.</TEXT>
+    </item>
+    <item>
+     <SPRSL>M</SPRSL>
+     <MSGNR>011</MSGNR>
+     <TEXT>No Definition for &amp;1 Structure on &amp;2 and &amp;3 , please define Structure.</TEXT>
+    </item>
+    <item>
+     <SPRSL>M</SPRSL>
+     <MSGNR>012</MSGNR>
+     <TEXT>No LSMW defined for &amp;1 and &amp;2. please define lSMW to be used.</TEXT>
+    </item>
+    <item>
+     <SPRSL>M</SPRSL>
+     <MSGNR>013</MSGNR>
+     <TEXT>No mapping was performed before run LSMW.</TEXT>
+    </item>
+    <item>
+     <SPRSL>M</SPRSL>
+     <MSGNR>014</MSGNR>
+     <TEXT>There were errors during mapping process.</TEXT>
+    </item>
+    <item>
+     <SPRSL>M</SPRSL>
+     <MSGNR>015</MSGNR>
+     <TEXT>Mapping was performed correctly.</TEXT>
+    </item>
+    <item>
+     <SPRSL>M</SPRSL>
+     <MSGNR>016</MSGNR>
+     <TEXT>No output file name selected, file will be saved on system.</TEXT>
+    </item>
+    <item>
+     <SPRSL>M</SPRSL>
+     <MSGNR>017</MSGNR>
+     <TEXT>Function module &amp;1 does not exist.</TEXT>
+    </item>
+    <item>
+     <SPRSL>M</SPRSL>
+     <MSGNR>018</MSGNR>
+     <TEXT>Vendor &amp;1 does not exist in company &amp;2.</TEXT>
+    </item>
+    <item>
+     <SPRSL>M</SPRSL>
+     <MSGNR>019</MSGNR>
+     <TEXT>Vendor account group does not exist for vendor &amp;1.</TEXT>
+    </item>
+    <item>
+     <SPRSL>M</SPRSL>
+     <MSGNR>020</MSGNR>
+     <TEXT>Vendor number does not exist.</TEXT>
+    </item>
+    <item>
+     <SPRSL>M</SPRSL>
+     <MSGNR>021</MSGNR>
+     <TEXT>Account &amp;1 already adjusted on &amp;2 for company code &amp;3</TEXT>
+    </item>
+    <item>
+     <SPRSL>M</SPRSL>
+     <MSGNR>022</MSGNR>
+     <TEXT>Vendor contains more than one account. Choose a partner bank type.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>001</MSGNR>
+     <TEXT>Plusieurs factures pour cet identifiant : &amp;1.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>002</MSGNR>
+     <TEXT>Aucune facture pour cet identifiant : &amp;1.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>003</MSGNR>
+     <TEXT>Pièce &amp;1 est déjà débloquée.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>004</MSGNR>
+     <TEXT>Account&amp;1</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>005</MSGNR>
+     <TEXT>GL Account &amp;1  is not maintained in ZCO014T_GLNATR</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>006</MSGNR>
+     <TEXT>Account &amp;1 of Nature &amp;2 is not authorized with destination &amp;3</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>007</MSGNR>
+     <TEXT>&amp;1 : &amp;2 is not valid.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>008</MSGNR>
+     <TEXT>&amp;1 is not valid.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>009</MSGNR>
+     <TEXT>&amp;1 : &amp;2 and &amp;3 chosen do not match.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>010</MSGNR>
+     <TEXT>No Definition for &amp;1 Structure on &amp;2 , please define Structure.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>011</MSGNR>
+     <TEXT>No Definition for &amp;1 Structure on &amp;2 and &amp;3 , please define Structure.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>012</MSGNR>
+     <TEXT>No LSMW defined for &amp;1 and &amp;2. please define lSMW to be used.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>013</MSGNR>
+     <TEXT>No mapping was performed before run LSMW.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>014</MSGNR>
+     <TEXT>There were errors during mapping process.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>015</MSGNR>
+     <TEXT>Mapping was performed correctly.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>016</MSGNR>
+     <TEXT>No output file name selected, file will be saved on system.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>017</MSGNR>
+     <TEXT>Function module &amp;1 does not exist.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>018</MSGNR>
+     <TEXT>Vendor &amp;1 does not exist in company &amp;2.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>019</MSGNR>
+     <TEXT>Vendor account group does not exist for vendor &amp;1.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>020</MSGNR>
+     <TEXT>Vendor number does not exist.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>021</MSGNR>
+     <TEXT>Account &amp;1 already adjusted on &amp;2 for company code &amp;3</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>022</MSGNR>
+     <TEXT>Vendor contains more than one account. Choose a partner bank type.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>023</MSGNR>
+     <TEXT>Please check GUI number &amp;1 in assignment</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>024</MSGNR>
+     <TEXT>Please check the VAT reguist. of vendor &amp;1 in ref.1</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>025</MSGNR>
+     <TEXT>Please check the GUI issed date &amp;1 in baseline date</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>026</MSGNR>
+     <TEXT>Please check the format type &amp;1 in ref.2</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>027</MSGNR>
+     <TEXT>Please fill in internal order number in &quot;Order&quot;</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>028</MSGNR>
+     <TEXT>Vendor has several bank accounts. Choose a payment method.</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>029</MSGNR>
+     <TEXT>Renseigner un trading partner pour ce compte. Choisir type doc ZB/ZC</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>030</MSGNR>
+     <TEXT>Le trading partner &amp;1 est bloqué pour comptabilisation</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>031</MSGNR>
+     <TEXT>SCB indicator is Mandatory for International Vendors</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>032</MSGNR>
+     <TEXT>Posting for COUPA &amp; &amp; &amp; is already created</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>033</MSGNR>
+     <TEXT>Veuillez renseigner le montant de base de la déclaration d&apos;honoraires</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>050</MSGNR>
+     <TEXT>Country Key is not maintained in table ZPATH</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>051</MSGNR>
+     <TEXT>Please correct the logical path in either table ZPATH &amp;1</TEXT>
+    </item>
+    <item>
+     <SPRSL>N</SPRSL>
+     <MSGNR>053</MSGNR>
+     <TEXT>No data found on entered selection</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>001</MSGNR>
+     <TEXT>Plusieurs factures pour cet identifiant : &amp;1.</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>002</MSGNR>
+     <TEXT>Aucune facture pour cet identifiant : &amp;1.</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>003</MSGNR>
+     <TEXT>Pièce &amp;1 est déjà débloquée.</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>004</MSGNR>
+     <TEXT>Account&amp;1</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>005</MSGNR>
+     <TEXT>GL Account &amp;1  is not maintained in ZCO014T_GLNATR</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>006</MSGNR>
+     <TEXT>Account &amp;1 of Nature &amp;2 is not authorized with destination &amp;3</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>007</MSGNR>
+     <TEXT>&amp;1 : &amp;2 is not valid.</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>008</MSGNR>
+     <TEXT>&amp;1 is not valid.</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>009</MSGNR>
+     <TEXT>&amp;1 : &amp;2 and &amp;3 chosen do not match.</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>010</MSGNR>
+     <TEXT>No Definition for &amp;1 Structure on &amp;2 , please define Structure.</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>011</MSGNR>
+     <TEXT>No Definition for &amp;1 Structure on &amp;2 and &amp;3 , please define Structure.</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>012</MSGNR>
+     <TEXT>No LSMW defined for &amp;1 and &amp;2. please define lSMW to be used.</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>013</MSGNR>
+     <TEXT>No mapping was performed before run LSMW.</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>014</MSGNR>
+     <TEXT>There were errors during mapping process.</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>015</MSGNR>
+     <TEXT>Mapping was performed correctly.</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>016</MSGNR>
+     <TEXT>No output file name selected, file will be saved on system.</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>017</MSGNR>
+     <TEXT>Function module &amp;1 does not exist.</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>018</MSGNR>
+     <TEXT>Vendor &amp;1 does not exist in company &amp;2.</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>019</MSGNR>
+     <TEXT>Vendor account group does not exist for vendor &amp;1.</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>020</MSGNR>
+     <TEXT>Vendor number does not exist.</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>021</MSGNR>
+     <TEXT>Account &amp;1 already adjusted on &amp;2 for company code &amp;3</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>022</MSGNR>
+     <TEXT>Vendor contains more than one account. Choose a partner bank type.</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>023</MSGNR>
+     <TEXT>Please check GUI number &amp;1 in assignment</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>024</MSGNR>
+     <TEXT>Please check the VAT reguist. of vendor &amp;1 in ref.1</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>025</MSGNR>
+     <TEXT>Please check the GUI issed date &amp;1 in baseline date</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>026</MSGNR>
+     <TEXT>Please check the format type &amp;1 in ref.2</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>027</MSGNR>
+     <TEXT>Please fill in internal order number in &quot;Order&quot;</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>028</MSGNR>
+     <TEXT>Vendor has several bank accounts. Choose a payment method.</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>029</MSGNR>
+     <TEXT>Renseigner un trading partner pour ce compte. Choisir type doc ZB/ZC</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>030</MSGNR>
+     <TEXT>Le trading partner &amp;1 est bloqué pour comptabilisation</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>031</MSGNR>
+     <TEXT>SCB indicator is Mandatory for International Vendors</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>032</MSGNR>
+     <TEXT>Posting for COUPA &amp; &amp; &amp; is already created</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>033</MSGNR>
+     <TEXT>Veuillez renseigner le montant de base de la déclaration d&apos;honoraires</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>034</MSGNR>
+     <TEXT>General account &amp; not authorized for VAT code &amp;, please check data</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>050</MSGNR>
+     <TEXT>Country Key is not maintained in table ZPATH</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>051</MSGNR>
+     <TEXT>Please correct the logical path in either table ZPATH &amp;1</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>053</MSGNR>
+     <TEXT>No data found on entered selection</TEXT>
+    </item>
+   </T100_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

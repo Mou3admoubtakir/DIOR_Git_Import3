@@ -1,0 +1,16 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZFI_I_GLACCLINEITM_SYRUS_CUB"
+    ],
+    "ASSOCIATED": [
+      "I_CHARTOFACCOUNTS",
+      "I_FINANCIALACCOUNTTYPE",
+      "I_GLACCOUNTINCHARTOFACCOUNTS",
+      "ZFI_ACCOUNT_NATURE_SYRUS"
+    ],
+    "BASE": [
+      "ZFI_I_GLACCLINEITM_SYRUS_CUB"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "I_MATERIAL",
+      "ZFI_I_REVERSE"
+    ],
+    "ASSOCIATED": [
+      "I_MATERIAL"
+    ]
+  }
+}

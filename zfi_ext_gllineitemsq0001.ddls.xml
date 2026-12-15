@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DDLS" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DDLS>
+    <DDLNAME>ZFI_EXT_GLLINEITEMSQ0001</DDLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <PARENTNAME>C_GLLINEITEMSQ0001</PARENTNAME>
+    <DDTEXT>Extension for Journal Entry Analyser</DDTEXT>
+    <SOURCE_TYPE>E</SOURCE_TYPE>
+   </DDLS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,8 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZFI_ANAPLAN_SALES_PRICING_ITM",
+      "ZSD_I_TVARVC_BASIC"
+    ]
+  }
+}

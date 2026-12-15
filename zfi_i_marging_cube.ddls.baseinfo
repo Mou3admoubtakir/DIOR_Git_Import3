@@ -1,0 +1,13 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZFI_I_MARGING_DATA",
+      "ZFI_I_MARGIN_FA_GRP"
+    ],
+    "ASSOCIATED": [
+      "I_COMPANYCODE",
+      "I_FUNCTIONALAREA",
+      "ZFI_I_MARGIN_FA_GRP"
+    ]
+  }
+}

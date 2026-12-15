@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZFBP_I_1023</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+    <STEXT>FBP_I_1023: Message Class for S4H to ANAPLAN Interface</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFBP_I_1023</ARBGB>
+     <MSGNR>000</MSGNR>
+     <TEXT>&quot;Cliend Id&quot; not found in header text of billing document &amp; .</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFBP_I_1023</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>An error occurs at the creation of file &amp; .</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFBP_I_1023</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>No logical file name found in customizing table (zallca015t_01)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFBP_I_1023</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>No physical path is configured for logical file name &amp;1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFBP_I_1023</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>No data found for the current selection</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFBP_I_1023</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>&amp; billings extracted.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFBP_I_1023</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>Path: &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFBP_I_1023</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>File &amp; is created</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFBP_I_1023</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>No authorization to open file &amp;</TEXT>
+    </T100>
+   </T100>
+   <I18N_LANGS>
+    <LANGU>F</LANGU>
+   </I18N_LANGS>
+   <T100_TEXTS>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>000</MSGNR>
+     <TEXT>Le &quot;Cliend Id&quot; n&apos;existe pas dans le texte d&apos;entête de la facture &amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>001</MSGNR>
+     <TEXT>Une erreur s&apos;est produite lors de la création du fichier &amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>002</MSGNR>
+     <TEXT>Aucun nom de fichier logique trouvé dans la table de param(zallca015t_01)</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>003</MSGNR>
+     <TEXT>Aucun chemin physique n&apos;a été configuré pour le nom du fichier logique &amp;1</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>004</MSGNR>
+     <TEXT>Aucune donnée trouvée pour la sélection actuelle</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>005</MSGNR>
+     <TEXT>&amp; factures extraites.</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>006</MSGNR>
+     <TEXT>Chemin: &amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>007</MSGNR>
+     <TEXT>Le fichier &amp; a été créé</TEXT>
+    </item>
+    <item>
+     <SPRSL>F</SPRSL>
+     <MSGNR>008</MSGNR>
+     <TEXT>Vous n&apos;avez pas l&apos;autorisation d&apos;ouvrir le fichier &amp;.</TEXT>
+    </item>
+   </T100_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

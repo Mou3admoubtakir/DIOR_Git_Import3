@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "I_LEDGER",
+      "ZFI_I_TVARVC_BASIC",
+      "ACDOCA",
+      "MATDOC"
+    ]
+  }
+}

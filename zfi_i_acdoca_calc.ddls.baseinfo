@@ -1,0 +1,12 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "I_MATERIAL",
+      "P_ACDOCA",
+      "ZFI_I_TVARVC_BASIC"
+    ],
+    "ASSOCIATED": [
+      "I_MATERIAL"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "I_COMPANYCODE",
+      "I_SUPPLIER",
+      "ZFI_I_ACDOCA_AGG",
+      "ZFI_I_ACDOCA_SEL",
+      "ZFI_I_CUSTRET_AGG",
+      "ZFI_I_DESTRUCT_AGG",
+      "ZFI_I_INDISIO_AGG",
+      "ZFI_I_NETEXIO_AGG",
+      "ZFI_I_RECEIPT_AGG",
+      "ZFI_I_REVERSE_AGG",
+      "ZFI_I_SALES_AGG",
+      "ZFI_I_TRANSFERIN_AGG",
+      "ZFI_I_TRANSFEROUT_AGG",
+      "ZFI_I_TVARVC_BASIC",
+      "ZVFI_I_MATDOCA_AGG",
+      "Z_I_MATERIAL_COLOR",
+      "MARA"
+    ],
+    "ASSOCIATED": [
+      "I_COMPANYCODE",
+      "I_MATERIAL",
+      "I_SUPPLIER",
+      "Z_I_MATERIAL_COLOR",
+      "Z_I_PRODUCTHIER_PRODUCT",
+      "MARA"
+    ]
+  }
+}

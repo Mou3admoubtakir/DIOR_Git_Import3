@@ -1,0 +1,15 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "I_JOURNALENTRYITEMCUBE"
+    ],
+    "ASSOCIATED": [
+      "I_COMPANYCODE",
+      "I_FISCALYEARFORCOMPANYCODE",
+      "I_FUNCTIONALAREA"
+    ],
+    "BASE": [
+      "I_JOURNALENTRYITEMCUBE"
+    ]
+  }
+}

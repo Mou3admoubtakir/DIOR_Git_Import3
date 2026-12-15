@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_FUGR" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <AREAT>Check iban for BP creation</AREAT>
+   <INCLUDES>
+    <SOBJ_NAME>LZFI_IBAN_CHECKTOP</SOBJ_NAME>
+    <SOBJ_NAME>SAPLZFI_IBAN_CHECK</SOBJ_NAME>
+   </INCLUDES>
+   <FUNCTIONS>
+    <item>
+     <FUNCNAME>ZFI_CONVERT_IBAN</FUNCNAME>
+     <REMOTE_CALL>R</REMOTE_CALL>
+     <SHORT_TEXT>Convert iban</SHORT_TEXT>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>I_IBAN</PARAMETER>
+       <TYP>IBAN</TYP>
+      </RSIMP>
+     </IMPORT>
+     <EXPORT>
+      <RSEXP>
+       <PARAMETER>E_BANK_ACCOUNT</PARAMETER>
+       <TYP>BANKN35</TYP>
+      </RSEXP>
+      <RSEXP>
+       <PARAMETER>E_BANK_CONTROL_KEY</PARAMETER>
+       <DBFIELD>KNBK_BF-BKONT</DBFIELD>
+      </RSEXP>
+      <RSEXP>
+       <PARAMETER>E_BANK_COUNTRY</PARAMETER>
+       <DBFIELD>KNBK_BF-BANKS</DBFIELD>
+      </RSEXP>
+      <RSEXP>
+       <PARAMETER>E_BANK_NUMBER</PARAMETER>
+       <DBFIELD>BNKA-BNKLZ</DBFIELD>
+      </RSEXP>
+      <RSEXP>
+       <PARAMETER>E_SWIFT</PARAMETER>
+       <DBFIELD>BNKA-SWIFT</DBFIELD>
+      </RSEXP>
+      <RSEXP>
+       <PARAMETER>ET_MESSAGES</PARAMETER>
+       <TYP>BAPIRETTAB</TYP>
+      </RSEXP>
+     </EXPORT>
+     <EXCEPTION>
+      <RSEXC>
+       <EXCEPTION>NO_CONVERSION</EXCEPTION>
+      </RSEXC>
+      <RSEXC>
+       <EXCEPTION>NOT_FOUND</EXCEPTION>
+      </RSEXC>
+     </EXCEPTION>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>I_IBAN</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>IBAN (International Bank Account Number)</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>E_BANK_ACCOUNT</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Bank Account Number</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>E_BANK_CONTROL_KEY</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Bank Control Key</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>E_BANK_COUNTRY</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Country/Region Key of Bank</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>E_BANK_NUMBER</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Bank Number</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>E_SWIFT</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>SWIFT/BIC for International Payments</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>ET_MESSAGES</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Returnparameter-Tabelle BAPIRET2</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>NO_CONVERSION</PARAMETER>
+       <KIND>X</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>NOT_FOUND</PARAMETER>
+       <KIND>X</KIND>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+   </FUNCTIONS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

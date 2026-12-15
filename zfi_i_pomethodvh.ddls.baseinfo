@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "DD07T"
+    ],
+    "ASSOCIATED": [
+      "ZFI_I_POMETHODVHT"
+    ]
+  }
+}

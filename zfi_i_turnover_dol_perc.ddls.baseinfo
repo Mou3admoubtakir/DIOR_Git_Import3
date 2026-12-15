@@ -1,0 +1,8 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZFI_I_DOL_TOTAL_BALANCE",
+      "ZFI_I_SUPP_CUST_COMP"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZFI_I_BP_TURNOVER_DOL",
+      "ZFI_I_VENCUST_DB"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_CUS2" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <CUS2>
+    <HEADER>
+     <ATTR_ID>ZFI_GL_MASS_UPL_MAPP</ATTR_ID>
+     <ROADMAP_ID>899</ROADMAP_ID>
+     <COUNTRY>A</COUNTRY>
+     <ACTIVITY>3</ACTIVITY>
+     <CRITICAL>2</CRITICAL>
+    </HEADER>
+    <TITLES>
+     <CUS_ATRT>
+      <SPRAS>E</SPRAS>
+      <ATTR_ID>ZFI_GL_MASS_UPL_MAPP</ATTR_ID>
+      <TEXT>Upload Mapping Tables from CSV</TEXT>
+     </CUS_ATRT>
+    </TITLES>
+    <COMPONENTS>
+     <TFM18>
+      <DOKCLASS>SIMG</DOKCLASS>
+      <DOKNAME>ZFI_GL_MASS_UPL_MAPP</DOKNAME>
+      <FUNCT>HLA0001200</FUNCT>
+     </TFM18>
+    </COMPONENTS>
+   </CUS2>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Defenition for BP SUPPLIER'
+define service ZFI_AP_BPSUPPLIER_SRV {
+  expose ZFI_C_BPSUPPLIER as BPSupplier;
+}

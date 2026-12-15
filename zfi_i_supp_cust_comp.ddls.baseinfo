@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "I_CUSTOMER",
+      "I_CUSTOMERCOMPANY",
+      "I_SUPPLIER",
+      "I_SUPPLIERCOMPANY"
+    ]
+  }
+}

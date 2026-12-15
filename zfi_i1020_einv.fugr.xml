@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_FUGR" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <AREAT>FG for FM Z_FI_I1020_EINVOIC</AREAT>
+   <INCLUDES>
+    <SOBJ_NAME>LZFI_I1020_EINVTOP</SOBJ_NAME>
+    <SOBJ_NAME>SAPLZFI_I1020_EINV</SOBJ_NAME>
+   </INCLUDES>
+   <FUNCTIONS>
+    <item>
+     <FUNCNAME>Z_FI_I1020_EINVOIC</FUNCNAME>
+     <SHORT_TEXT>Wrapper FM for IDOC Extension ZEINVOIC02</SHORT_TEXT>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>OBJECT</PARAMETER>
+       <DBFIELD>NAST</DBFIELD>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>CONTROL_RECORD_IN</PARAMETER>
+       <DBFIELD>EDIDC</DBFIELD>
+      </RSIMP>
+     </IMPORT>
+     <EXPORT>
+      <RSEXP>
+       <PARAMETER>CONTROL_RECORD_OUT</PARAMETER>
+       <DBFIELD>EDIDC</DBFIELD>
+      </RSEXP>
+      <RSEXP>
+       <PARAMETER>OBJECT_TYPE</PARAMETER>
+       <DBFIELD>WFAS1-ASGTP</DBFIELD>
+      </RSEXP>
+     </EXPORT>
+     <TABLES>
+      <RSTBL>
+       <PARAMETER>INT_EDIDD</PARAMETER>
+       <DBSTRUCT>EDIDD</DBSTRUCT>
+      </RSTBL>
+     </TABLES>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>OBJECT</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Message Status</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>CONTROL_RECORD_IN</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Control record (IDoc)</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>CONTROL_RECORD_OUT</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Control record (IDoc)</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>OBJECT_TYPE</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Workflow: Object type of the link</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>INT_EDIDD</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Data record (IDoc)</STEXT>
+      </RSFDO>
+     </DOCUMENTATION>
+     <EXCEPTION_CLASSES>X</EXCEPTION_CLASSES>
+    </item>
+   </FUNCTIONS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

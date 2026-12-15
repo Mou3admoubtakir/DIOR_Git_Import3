@@ -1,0 +1,2 @@
+FUNCTION-POOL ZFI_FACTURE.                  "MESSAGE-ID ..
+

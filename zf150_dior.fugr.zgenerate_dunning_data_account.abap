@@ -1,0 +1,32 @@
+FUNCTION ZGENERATE_DUNNING_DATA_ACCOUNT.
+*"--------------------------------------------------------------------
+*"*"Interface locale :
+*"  IMPORTING
+*"     VALUE(I_BUKRS) LIKE  F150V-BUKRS DEFAULT SPACE
+*"     VALUE(I_KUNNR) LIKE  F150V-KUNNR DEFAULT SPACE
+*"     VALUE(I_LIFNR) LIKE  F150V-LIFNR DEFAULT SPACE
+*"     VALUE(I_OFI) LIKE  BOOLE-BOOLE DEFAULT 'X'
+*"--------------------------------------------------------------------
+* decalaration
+  DATA: H_USR01 LIKE USR01.
+
+
+  REFRESH TI_FIMSG.
+  F150V-BUKRS  = I_BUKRS.
+  F150V-KUNNR  = I_KUNNR.
+  F150V-LIFNR  = I_LIFNR.
+  F150V-LAUFD  = SY-DATUM.
+  F150V-AUSDT  = SY-DATUM.
+  F150V-GRDAT  = SY-DATUM.
+  H_REPRINT    = SPACE.
+  H_OFI        = I_OFI.
+  CALL FUNCTION 'GET_PRINT_PARAM'
+       EXPORTING
+            I_BNAME = SY-UNAME
+       IMPORTING
+            E_USR01 = H_USR01
+       EXCEPTIONS
+            OTHERS  = 1.
+  ITCPO-TDDEST = H_USR01-SPLD.
+  CALL SCREEN 1002 STARTING AT  3 06.
+ENDFUNCTION.

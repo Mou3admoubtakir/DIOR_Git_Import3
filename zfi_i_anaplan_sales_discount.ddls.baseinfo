@@ -1,0 +1,11 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "I_BILLINGDOCUMENTBASIC",
+      "ZSD_I_TVARVC_BASIC",
+      "PRCD_ELEMENTS",
+      "T685",
+      "T685T"
+    ]
+  }
+}

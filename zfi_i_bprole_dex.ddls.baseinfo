@@ -1,0 +1,7 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "I_BUSINESSPARTNER_TO_BP_ROLE"
+    ]
+  }
+}

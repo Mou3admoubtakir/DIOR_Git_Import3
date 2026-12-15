@@ -1,0 +1,8 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "I_JOURNALENTRYITEMCUBE",
+      "ZSD_I_TVARVC_BASIC"
+    ]
+  }
+}

@@ -1,0 +1,1172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xfa generator="AdobeLiveCycleDesignerES_V9.0.1.0.20091206.1.615263_SAP" APIVersion="3.2.9310.0"?><xdp:xdp xmlns:xdp="http://ns.adobe.com/xdp/" timeStamp="2014-02-19T13:28:20Z" uuid="cb3d6ab3-98f7-4c88-a99e-788c9fae79f8">
+<template xmlns:xliff="urn:oasis:names:tc:xliff:document:1.1" xmlns="http://www.xfa.org/schema/xfa-template/2.6/">
+   <tags xmlns="http://www.xfa.org/schema/xfa-xliff/1.0/"><value id="N1025">Exportation - Exonération  de TVA - Art. 262 l. du code général des impots</value><value id="N1056">Livraison intracommunautaire - Exonération de tva - Art. 262 ter l. du code général des impots</value><value id="N1212">IBAN:</value><value id="N1225">Titulaire du compte:</value><value id="N1266">BIC:</value><value id="N1273">Banque:</value><value id="N1420">N °TVA INTRACOM:</value><value id="N1447">(Code SWIFT)</value><value id="N1457">Délai de réglement:</value><value id="N1504">Exonération de TVA - Attestation selon art. 275 du code général des impôts.</value><value id="N1534">Mode de paiement:</value><value id="N173">FACTURE</value><value id="N1781">Zone de texte</value><value id="N1851">Zone de texte</value><value id="N1889"><body xmlns="http://www.w3.org/1999/xhtml" xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" xmlns:xfa="http://www.xfa.org/schema/xfa-data/1.0/" xfa:APIVersion="2.4.7215.0"><p style="text-decoration:none">Page<span style="xfa-spacerun:yes"> </span><span xfa:embed="#floatingField018467" xfa:embedMode="raw" xfa:embedType="uri"/> /<span style="xfa-spacerun:yes"> </span><span xfa:embed="#floatingField006334" xfa:embedMode="raw" xfa:embedType="uri"/></p></body></value><value id="N1975">Libellé</value><value id="N2014">Quantité</value><value id="N2053">Unité</value><value id="N2092">Prix H.T</value><value id="N2512">Prix H. T</value><value id="N2561">Taxe</value><value id="N259">Date:</value><value id="N2607"><body xmlns="http://www.w3.org/1999/xhtml" xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" xmlns:xfa="http://www.xfa.org/schema/xfa-data/1.0/" xfa:APIVersion="2.4.7215.0"><p><span style="xfa-spacerun:yes"> </span><span style="font-family:'Times New Roman';font-size:11pt;font-weight:bold">Devise</span></p></body></value><value id="N2610">Prix Total T. T. C</value><value id="N410">Nº de facture:</value><value id="N487">Nºde client:</value><value id="N528">Date d'échéance:</value><value id="N531">Veuillez effectuer le paiement à :</value><value id="N685">Devise:</value></tags>
+   <?formServer defaultPDFRenderFormat acrobat8.1static?>
+   <subform layout="tb" name="data" restoreState="auto">
+      <pageSet>
+         <pageArea id="Page1" name="Page1">
+            <field h="20mm" name="GRAPHIC" w="75mm" x="10mm" y="10mm">
+               <ui>
+                  <imageEdit>
+                     <margin/>
+                     <border>
+                        <?templateDesigner StyleID aped3?>
+                        <edge stroke="lowered"/>
+                     </border>
+                  </imageEdit>
+               </ui>
+               <caption placement="bottom" reserve="4.1313mm">
+                  <font size="11pt" typeface="Times New Roman"/>
+                  <para vAlign="middle"/>
+                  <value>
+                     <text xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/"/>
+                  </value>
+               </caption>
+               <bind match="dataRef" ref="$.GRAPHIC"/>
+               <desc>
+                  <exData name="Annotation du schéma">Noeud graphique GRAPHIC 
+ LS_HEADER-LOGO </exData>
+                  <text name="Annotation du schéma">URL pour un logo PDF</text>
+                  <exData name="Annotation du schéma">Noeud graphique GRAPHIC 
+ LS_HEADER-LOGO </exData>
+               </desc>
+               <para vAlign="middle"/>
+               <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+               <font typeface="Arial"/>
+               <value>
+                  <image aspect="none"/>
+               </value>
+            </field>
+            <subform layout="tb" name="D104.D105.D106" w="75mm" x="10mm" y="40mm">
+               <?templateDesigner expand 1?></subform>
+            <subform layout="tb" name="D108.D109.D110" w="85mm" x="10mm" y="65mm">
+               <field h="9mm" name="BLDAT" w="80mm">
+                  <ui>
+                     <dateTimeEdit>
+                        <border presence="hidden">
+                           <?templateDesigner StyleID aped0?></border>
+                        <margin/>
+                     </dateTimeEdit>
+                  </ui>
+                  <font size="11pt" typeface="Times New Roman"/>
+                  <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+                  <para vAlign="middle"/>
+                  <value>
+                     <date/>
+                  </value>
+                  <caption reserve="34mm">
+                     <font baselineShift="0pt" size="11pt" typeface="Times New Roman"/>
+                     <para marginLeft="0pt" marginRight="0pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt" vAlign="middle"/>
+                     <value>
+                        <text xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" xft-xliff:id="N259" xliff:rid="N259">Date:</text>
+                     </value>
+                  </caption>
+                  <bind match="dataRef" ref="$record.LS_ITEM.BLDAT">
+                     <picture>date{DD.MM.YYYY}</picture>
+                  </bind>
+                  <desc>
+                     <text name="Annotation du schéma">Date de la pièce</text>
+                     <text name="Annotation du schéma">Date de la pièce</text>
+                  </desc>
+                  <format>
+                     <picture>date{DD.MM.YYYY}</picture>
+                  </format>
+               </field>
+               <field h="9mm" name="BELNR" w="80mm">
+                  <ui>
+                     <textEdit>
+                        <border presence="hidden">
+                           <?templateDesigner StyleID aped0?></border>
+                        <margin/>
+                     </textEdit>
+                  </ui>
+                  <font size="11pt" typeface="Times New Roman"/>
+                  <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+                  <para vAlign="middle"/>
+                  <caption reserve="34mm">
+                     <font baselineShift="0pt" size="11pt" typeface="Times New Roman"/>
+                     <para marginLeft="0pt" marginRight="0pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt" vAlign="middle"/>
+                     <value>
+                        <exData contentType="text/html" xliff:rid="AB7A118D-32B6-42AA-857C-EFB2E8A67BEF">
+                           <body xmlns="http://www.w3.org/1999/xhtml" xmlns:xfa="http://www.xfa.org/schema/xfa-data/1.0/" xfa:APIVersion="2.7.0.0"><p style="text-decoration:none;letter-spacing:0in">Invoice<span style="xfa-spacerun:yes"> </span>N<span style="vertical-align:3.41pt;font-size:7.25pt">o</span>:</p></body>
+                        </exData>
+                     </value>
+                  </caption>
+                  <bind match="dataRef" ref="$record.HEAD.BELNR"/>
+                  <value>
+                     <text maxChars="10"/>
+                  </value>
+                  <desc>
+                     <text name="Annotation du schéma">Numéro de pièce comptable</text>
+                     <text name="Annotation du schéma">Numéro de pièce comptable</text>
+                  </desc>
+               </field>
+               <field h="9mm" name="KONTO" w="80mm">
+                  <ui>
+                     <textEdit>
+                        <border presence="hidden">
+                           <?templateDesigner StyleID aped0?></border>
+                        <margin/>
+                     </textEdit>
+                  </ui>
+                  <font size="11pt" typeface="Times New Roman"/>
+                  <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+                  <para vAlign="middle"/>
+                  <caption reserve="34mm">
+                     <font baselineShift="0pt" size="11pt" typeface="Times New Roman"/>
+                     <para marginLeft="0pt" marginRight="0pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt" vAlign="middle"/>
+                     <value>
+                        <exData contentType="text/html" xliff:rid="8F8F9256-C60F-4AD4-B386-2F0E513387DF">
+                           <body xmlns="http://www.w3.org/1999/xhtml" xmlns:xfa="http://www.xfa.org/schema/xfa-data/1.0/" xfa:APIVersion="2.7.0.0"><p style="text-decoration:none;letter-spacing:0in">Customer<span style="xfa-spacerun:yes"> </span>N<span style="vertical-align:3.41pt;font-size:7.25pt">o</span>:</p></body>
+                        </exData>
+                     </value>
+                  </caption>
+                  <bind match="dataRef" ref="$record.HEAD.KONTO"/>
+                  <value>
+                     <text maxChars="10"/>
+                  </value>
+                  <desc>
+                     <text name="Annotation du schéma">N° compte client/fournisseur</text>
+                     <text name="Annotation du schéma">N° compte client/fournisseur</text>
+                  </desc>
+               </field>
+               <field h="9mm" name="LV_FAEDT" w="80mm" x="0mm" y="0mm">
+                  <ui>
+                     <dateTimeEdit>
+                        <border presence="hidden">
+                           <?templateDesigner StyleID aped0?></border>
+                        <margin/>
+                     </dateTimeEdit>
+                  </ui>
+                  <font size="11pt" typeface="Times New Roman"/>
+                  <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+                  <para vAlign="middle"/>
+                  <value>
+                     <date/>
+                  </value>
+                  <caption reserve="34mm">
+                     <font baselineShift="0pt" size="11pt" typeface="Times New Roman"/>
+                     <para marginLeft="0pt" marginRight="0pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt" vAlign="middle"/>
+                     <value>
+                        <text xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" xft-xliff:id="N528" xliff:rid="N528">Due Date :</text>
+                     </value>
+                  </caption>
+                  <desc>
+                     <text name="Annotation du schéma">Echéance nette</text>
+                  </desc>
+                  <bind match="dataRef" ref="$record.LV_FAEDT">
+                     <picture>date{DD.MM.YYYY}</picture>
+                  </bind>
+                  <format>
+                     <picture>date{DD.MM.YYYY}</picture>
+                  </format>
+               </field>
+               <?templateDesigner expand 1?></subform>
+            <medium long="297mm" short="210mm" stock="a4"/>
+            <field h="40mm" name="ADDRESS" w="90mm" x="105mm" y="65mm">
+               <ui>
+                  <textEdit multiLine="1">
+                     <border>
+                        <?templateDesigner StyleID aped2?>
+                     </border>
+                     <margin/>
+                  </textEdit>
+               </ui>
+               <font size="11pt" typeface="Times New Roman"/>
+               <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+               <para vAlign="middle"/>
+               <caption reserve="0in">
+                  <para vAlign="middle"/>
+               </caption>
+               <bind match="dataRef" ref="$.ADDRESS"/>
+               <desc>
+                  <exData name="Annotation du schéma">Noeud d'adresse ADDRESS 
+ ADDRESS-NUMBER-FIELD = LS_HEADER-ADRNR</exData>
+               </desc>
+            </field>
+            <subform layout="tb" name="D115.D116.D117" w="135mm" x="10mm" y="130mm">
+               <subform layout="tb" name="D114" w="100mm">
+                  <?templateDesigner expand 1?></subform>
+               <draw h="5mm" name="Titulaire" w="33.651mm">
+                  <ui>
+                     <textEdit/>
+                  </ui>
+                  <value>
+                     <exData contentType="text/html" xliff:rid="7FFCEAFE-6699-486E-9B9D-E223B7164CE5">
+                        <body xmlns="http://www.w3.org/1999/xhtml" xmlns:xfa="http://www.xfa.org/schema/xfa-data/1.0/" xfa:APIVersion="2.7.0.0"><p style="letter-spacing:0in">Account Holder<span style="text-decoration:none"> :</span></p></body>
+                     </exData>
+                  </value>
+                  <font baselineShift="0pt" size="11pt" typeface="Times New Roman" underline="1"/>
+                  <margin bottomInset="0.5mm" leftInset="0.5mm" rightInset="0.5mm" topInset="0.5mm"/>
+                  <para marginLeft="0pt" marginRight="0pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt"/>
+               </draw>
+               <field h="5mm" name="LV_COMPNAME" w="135mm">
+                  <ui>
+                     <textEdit>
+                        <border presence="hidden">
+                           <?templateDesigner StyleID aped0?></border>
+                        <margin/>
+                     </textEdit>
+                  </ui>
+                  <font size="11pt" typeface="Times New Roman"/>
+                  <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+                  <para vAlign="middle"/>
+                  <caption reserve="0in">
+                     <para vAlign="middle"/>
+                     <value>
+                        <text xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" xliff:rid="3846104D-0BB0-48E6-8D1C-C24D75B63015"/>
+                     </value>
+                  </caption>
+                  <bind match="dataRef" ref="$record.LV_COMPNAME"/>
+                  <value>
+                     <text maxChars="255"/>
+                  </value>
+                  <desc>
+                     <text name="Annotation du schéma">Société</text>
+                     <text name="Annotation du schéma">Société</text>
+                     <text name="Annotation du schéma">Code société ou nom de la société</text>
+                     <text name="Schema Annotation">Char255</text>
+                  </desc>
+               </field>
+               <draw h="0.17825in" name="space" w="29.2864mm">
+                  <ui>
+                     <textEdit/>
+                  </ui>
+                  <font typeface="Arial"/>
+                  <margin bottomInset="0.5mm" leftInset="0.5mm" rightInset="0.5mm" topInset="0.5mm"/>
+                  <?renderCache.bounds 80183 10000 0 0 1417 1417 0 0?></draw>
+               <draw h="5.233mm" name="Banque" w="29.287mm">
+                  <ui>
+                     <textEdit/>
+                  </ui>
+                  <value>
+                     <exData contentType="text/html" xliff:rid="8407BFEE-4DBB-462C-879E-DABFBC2DFDFB">
+                        <body xmlns="http://www.w3.org/1999/xhtml" xmlns:xfa="http://www.xfa.org/schema/xfa-data/1.0/" xfa:APIVersion="2.7.0.0"><p style="letter-spacing:0in">Bank<span style="text-decoration:none"> :</span></p></body>
+                     </exData>
+                  </value>
+                  <font baselineShift="0pt" size="11pt" typeface="Times New Roman" underline="1"/>
+                  <margin bottomInset="0.5mm" leftInset="0.5mm" rightInset="0.5mm" topInset="0.5mm"/>
+                  <para marginLeft="0pt" marginRight="0pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt"/>
+               </draw>
+               <field h="5.881mm" name="TEXT11" w="155mm">
+                  <ui>
+                     <textEdit>
+                        <border presence="hidden">
+                           <?templateDesigner StyleID aped0?></border>
+                        <margin/>
+                     </textEdit>
+                  </ui>
+                  <font size="11pt" typeface="Times New Roman" weight="bold"/>
+                  <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+                  <para vAlign="middle"/>
+                  <caption reserve="0in">
+                     <para vAlign="middle"/>
+                     <value>
+                        <text xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/"/>
+                     </value>
+                  </caption>
+                  <bind match="dataRef" ref="$record.LV_TEXT1.TEXT11"/>
+                  <value>
+                     <text maxChars="60"/>
+                  </value>
+                  <desc>
+                     <text name="Annotation du schéma">Société</text>
+                     <text name="Annotation du schéma">Zone de texte</text>
+                     <text name="Annotation du schéma">Désignation</text>
+                  </desc>
+               </field>
+               <field h="5.233mm" name="LV_SWIFT" w="65mm">
+                  <ui>
+                     <textEdit>
+                        <border presence="hidden">
+                           <?templateDesigner StyleID aped0?></border>
+                        <margin/>
+                     </textEdit>
+                  </ui>
+                  <font size="11pt" typeface="Times New Roman" weight="bold"/>
+                  <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+                  <para vAlign="middle"/>
+                  <caption reserve="35mm">
+                     <font baselineShift="0pt" size="11pt" typeface="Times New Roman"/>
+                     <para marginLeft="0pt" marginRight="0pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt" vAlign="middle"/>
+                     <value>
+                        <text xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" xft-xliff:id="N1266" xliff:rid="N1266">BIC :</text>
+                     </value>
+                  </caption>
+                  <bind match="dataRef" ref="$record.LV_SWIFT"/>
+                  <value>
+                     <text maxChars="11"/>
+                  </value>
+                  <desc>
+                     <text name="Annotation du schéma">Code SWIFT pour paiements internationaux</text>
+                     <text name="Annotation du schéma">Code SWIFT pour paiements internationaux</text>
+                  </desc>
+               </field>
+               <field h="5mm" name="LV_IBAN" w="135mm">
+                  <ui>
+                     <textEdit>
+                        <border presence="hidden">
+                           <?templateDesigner StyleID aped0?></border>
+                        <margin/>
+                     </textEdit>
+                  </ui>
+                  <font size="11pt" typeface="Times New Roman"/>
+                  <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+                  <para vAlign="middle"/>
+                  <caption reserve="35mm">
+                     <font baselineShift="0pt" size="11pt" typeface="Times New Roman"/>
+                     <para marginLeft="0pt" marginRight="0pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt" vAlign="middle"/>
+                     <value>
+                        <text xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" xft-xliff:id="N1212" xliff:rid="N1212">IBAN :</text>
+                     </value>
+                  </caption>
+                  <bind match="dataRef" ref="$record.LV_IBAN"/>
+               </field>
+               <subform layout="tb" name="D119.D120" w="95mm">
+                  <field h="5mm" name="WAERS" w="135mm">
+                     <ui>
+                        <textEdit>
+                           <border presence="hidden">
+                              <?templateDesigner StyleID aped0?></border>
+                           <margin/>
+                        </textEdit>
+                     </ui>
+                     <font size="11pt" typeface="Times New Roman"/>
+                     <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+                     <para vAlign="middle"/>
+                     <caption reserve="35mm">
+                        <font baselineShift="0pt" size="11pt" typeface="Times New Roman"/>
+                        <para marginLeft="0pt" marginRight="0pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt" vAlign="middle"/>
+                        <value>
+                           <text xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" xft-xliff:id="N685" xliff:rid="N685">Currency :</text>
+                        </value>
+                     </caption>
+                     <bind match="dataRef" ref="$record.LS_ITEM.WAERS"/>
+                     <value>
+                        <text maxChars="5"/>
+                     </value>
+                     <desc>
+                        <text name="Annotation du schéma">Clé de devise</text>
+                     </desc>
+                  </field>
+                  <?templateDesigner expand 0?></subform>
+               <field h="5mm" name="TEXT1" w="135mm">
+                  <ui>
+                     <textEdit>
+                        <border presence="hidden">
+                           <?templateDesigner StyleID aped0?></border>
+                        <margin/>
+                     </textEdit>
+                  </ui>
+                  <font size="11pt" typeface="Times New Roman"/>
+                  <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+                  <para vAlign="middle"/>
+                  <caption reserve="35mm">
+                     <font baselineShift="0pt" size="11pt" typeface="Times New Roman"/>
+                     <para marginLeft="0pt" marginRight="0pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt" vAlign="middle"/>
+                     <value>
+                        <text xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" xft-xliff:id="N1457" xliff:rid="N1457">Payment Delay :</text>
+                     </value>
+                  </caption>
+                  <bind match="dataRef" ref="$record.LV_TEXT1.TEXT1"/>
+                  <value>
+                     <text maxChars="50"/>
+                  </value>
+                  <desc>
+                     <text name="Annotation du schéma">Zone de texte</text>
+                  </desc>
+               </field>
+               <field h="5mm" name="TEXT1" w="135mm">
+                  <ui>
+                     <textEdit>
+                        <border presence="hidden">
+                           <?templateDesigner StyleID aped0?></border>
+                        <margin/>
+                     </textEdit>
+                  </ui>
+                  <font size="11pt" typeface="Times New Roman"/>
+                  <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+                  <para vAlign="middle"/>
+                  <caption reserve="35mm">
+                     <font baselineShift="0pt" size="11pt" typeface="Times New Roman"/>
+                     <para marginLeft="0pt" marginRight="0pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt" vAlign="middle"/>
+                     <value>
+                        <text xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" xft-xliff:id="N1534" xliff:rid="N1534">Payment Method :</text>
+                     </value>
+                  </caption>
+                  <bind match="dataRef" ref="$record.MODE.TEXT1"/>
+                  <value>
+                     <text maxChars="30"/>
+                  </value>
+                  <desc>
+                     <text name="Annotation du schéma">Mode paiement</text>
+                     <text name="Annotation du schéma">Signification mode de paiement dans la langue du pays</text>
+                  </desc>
+               </field>
+               <?templateDesigner expand 1?></subform>
+            <subform h="15mm" name="D113" w="100mm" x="100mm" y="110mm">
+               <event activity="initialize" name="event__initialize">
+                  <script contentType="application/x-javascript">if (this.LV_STCEG.rawValue == "")
+ {this.LV_STCEG.presence = "invisible";}
+</script>
+               </event>
+               <field h="10mm" name="LV_STCEG" w="95mm" x="5mm">
+                  <ui>
+                     <textEdit>
+                        <border presence="hidden">
+                           <?templateDesigner StyleID aped0?></border>
+                        <margin/>
+                     </textEdit>
+                  </ui>
+                  <font size="11pt" typeface="Times New Roman"/>
+                  <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="2mm"/>
+                  <para vAlign="middle"/>
+                  <caption reserve="0mm">
+                     <font baselineShift="0pt" size="11pt" typeface="Times New Roman"/>
+                     <para marginLeft="0pt" marginRight="0pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt" vAlign="middle"/>
+                  </caption>
+                  <bind match="dataRef" ref="$record.LV_STCEG"/>
+                  <value>
+                     <text maxChars="100"/>
+                  </value>
+                  <desc>
+                     <text name="Annotation du schéma">Numéro d'identification de la TVA sur chiffres d'affaires</text>
+                     <text name="Annotation du schéma">Numéro d'identification de la TVA sur chiffres d'affaires</text>
+                     <text name="Annotation du schéma">Numéro d'identification de la TVA sur chiffres d'affaires</text>
+                     <text name="Annotation du schéma">Numéro d'identification de la TVA sur chiffres d'affaires</text>
+                  </desc>
+               </field>
+               <?templateDesigner expand 1?></subform>
+            <field access="nonInteractive" h="7.5mm" id="floatingField018467" name="Page_active" presence="hidden" w="55mm" x="30mm" y="275mm">
+               <ui>
+                  <numericEdit>
+                     <border>
+                        <edge stroke="lowered"/>
+                     </border>
+                     <margin/>
+                  </numericEdit>
+               </ui>
+               <font typeface="Arial"/>
+               <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+               <para vAlign="middle"/>
+               <caption reserve="20mm">
+                  <para vAlign="middle"/>
+                  <value>
+                     <text xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" xft-xliff:id="N1781" xliff:rid="N1781">Zone de texte</text>
+                  </value>
+               </caption>
+               <calculate override="error"/>
+               <event activity="ready" name="event__layout_ready" ref="$layout">
+                  <script contentType="application/x-javascript">this.rawValue = xfa.layout.page(this);
+</script>
+               </event>
+               <?templateDesigner floatingFieldPlaceholder #?>
+               <bind match="none"/>
+            </field>
+            <field access="nonInteractive" h="7.5mm" id="floatingField006334" name="Nombre_de_pages" presence="hidden" w="55mm" x="30mm" y="275mm">
+               <ui>
+                  <numericEdit>
+                     <border>
+                        <edge stroke="lowered"/>
+                     </border>
+                     <margin/>
+                  </numericEdit>
+               </ui>
+               <font typeface="Arial"/>
+               <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+               <para vAlign="middle"/>
+               <caption reserve="20mm">
+                  <para vAlign="middle"/>
+                  <value>
+                     <text xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" xft-xliff:id="N1851" xliff:rid="N1851">Zone de texte</text>
+                  </value>
+               </caption>
+               <calculate override="error"/>
+               <event activity="ready" name="event__layout_ready" ref="$layout">
+                  <script contentType="application/x-javascript">this.rawValue = xfa.layout.pageCount();
+</script>
+               </event>
+               <?templateDesigner floatingFieldPlaceholder ##?>
+               <bind match="none"/>
+            </field>
+            <draw name="Pages" x="95mm" y="285mm">
+               <ui>
+                  <textEdit>
+                     <margin/>
+                  </textEdit>
+               </ui>
+               <value>
+                  <exData xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" contentType="text/html" maxLength="0" xft-xliff:id="N1889" xliff:rid="N1889">
+                     <body xmlns="http://www.w3.org/1999/xhtml" xmlns:xfa="http://www.xfa.org/schema/xfa-data/1.0/" xfa:APIVersion="2.4.7215.0"><p style="text-decoration:none">Page<span style="xfa-spacerun:yes"> </span><span xfa:embed="#floatingField018467" xfa:embedMode="raw" xfa:embedType="uri"/> /<span style="xfa-spacerun:yes"> </span><span xfa:embed="#floatingField006334" xfa:embedMode="raw" xfa:embedType="uri"/></p></body>
+                  </exData>
+               </value>
+               <font typeface="Arial"/>
+               <margin bottomInset="0mm" leftInset="0mm" rightInset="0mm" topInset="0mm"/>
+               <para vAlign="middle"/>
+            </draw>
+            <draw minH="5.233mm" minW="57.294mm" name="Texte_statique3" x="10mm" y="120mm">
+               <ui>
+                  <textEdit/>
+               </ui>
+               <value>
+                  <text xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" xft-xliff:id="N531" xliff:rid="N531">Please make payment to:</text>
+               </value>
+               <font baselineShift="0pt" size="11pt" typeface="Times New Roman" weight="bold"/>
+               <margin bottomInset="0.5mm" leftInset="0.5mm" rightInset="0.5mm" topInset="0.5mm"/>
+               <para marginLeft="0pt" marginRight="0pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt"/>
+            </draw>
+            <contentArea h="75mm" id="contenu_ID" name="contenu" w="185mm" x="10mm" y="200mm"/>
+            <subform h="75mm" name="contenu" w="185mm" x="10mm" y="205mm">
+               <keep intact="none"/>
+            </subform>
+            <field h="20mm" name="HEADER" w="75mm" x="10mm" y="25mm">
+               <ui>
+                  <textEdit>
+                     <border presence="hidden">
+                        <?templateDesigner StyleID aped0?></border>
+                     <margin/>
+                  </textEdit>
+               </ui>
+               <font size="11pt" typeface="Times New Roman" weight="bold"/>
+               <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+               <para hAlign="justify" vAlign="middle"/>
+               <caption reserve="0in">
+                  <para hAlign="justify" vAlign="middle"/>
+                  <value>
+                     <text xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/"/>
+                  </value>
+               </caption>
+               <bind match="dataRef" ref="$.HEADER"/>
+               <desc>
+                  <exData name="Annotation du schéma">Noeud texte TEXT
+Smart Form module texte 
+ NAME-FIELD = LS_HEADER-HEADER</exData>
+                  <text name="Annotation du schéma">Smart Forms : nom de l'en-tête dans le traitement de texte</text>
+                  <exData name="Annotation du schéma">Noeud texte TEXT
+Smart Form module texte 
+ NAME-FIELD = LS_HEADER-HEADER</exData>
+                  <exData name="Annotation du schéma">Noeud texte TEXT
+Smart Form module texte 
+ NAME-FIELD = LS_HEADER-HEADER</exData>
+                  <text name="Annotation du schéma">Smart Forms : nom de l'en-tête dans le traitement de texte</text>
+                  <exData name="Annotation du schéma">Noeud texte TEXT
+Smart Form module texte 
+ NAME-FIELD = LS_HEADER-HEADER</exData>
+                  <exData name="Annotation du schéma">Noeud d'adresse ADDRESS 
+ ADDRESS-NUMBER-FIELD = LS_HEADER-ADRNR</exData>
+                  <text name="Annotation du schéma">Smart Forms : nom de l'en-tête dans le traitement de texte</text>
+                  <exData name="Annotation du schéma">Noeud texte TEXT
+Smart Form module texte 
+ NAME-FIELD = LS_HEADER-HEADER</exData>
+               </desc>
+               <value>
+                  <exData contentType="text/html">
+                     <body xmlns="http://www.w3.org/1999/xhtml"/>
+                  </exData>
+               </value>
+            </field>
+            <subform layout="tb" name="D121" w="165mm" x="10mm" y="180mm">
+               <field h="9mm" name="MWSKZ" presence="hidden" w="10mm">
+                  <ui>
+                     <textEdit>
+                        <border presence="hidden">
+                           <?templateDesigner StyleID aped0?></border>
+                        <margin/>
+                     </textEdit>
+                  </ui>
+                  <font typeface="Arial"/>
+                  <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+                  <para vAlign="middle"/>
+                  <caption reserve="0in">
+                     <para vAlign="middle"/>
+                  </caption>
+                  <bind match="dataRef" ref="$record.MWSKZ"/>
+                  <value>
+                     <text maxChars="2"/>
+                  </value>
+                  <desc>
+                     <text name="Annotation du schéma">Code TVA sur C.A.</text>
+                  </desc>
+               </field>
+               <event activity="initialize" name="event__initialize">
+                  <script contentType="application/x-javascript">if (this.MWSKZ.rawValue == "E1")
+{this.Exportation.presence = "hidden";
+this.Exoneration.presence = "hidden";}
+else if (this.MWSKZ.rawValue == "A1") {
+ this.Livraison.presence = "hidden";
+ this.Exoneration.presence = "hidden";
+} else if (this.MWSKZ.rawValue == "A6") {
+ this.Exportation.presence = "hidden";
+ this.Livraison.presence = "hidden";}
+ else if (this.MWSKZ.rawValue != "A6" &amp;&amp; this.MWSKZ.rawValue != "E1" &amp;&amp; this.MWSKZ.rawValue != "A1")
+ {this.Exportation.presence = "hidden";
+ this.Exoneration.presence = "hidden";
+ this.Livraison.presence = "hidden";}
+</script>
+               </event>
+               <?templateDesigner expand 1?></subform>
+            <field h="10mm" name="ZTXT_DOC" w="40mm" x="135mm" y="35mm">
+               <ui>
+                  <textEdit>
+                     <border presence="hidden">
+                        <?templateDesigner StyleID aped0?></border>
+                     <margin/>
+                  </textEdit>
+               </ui>
+               <font size="16pt" typeface="Arial" weight="bold"/>
+               <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+               <para vAlign="middle"/>
+               <value>
+                  <text maxChars="10"/>
+               </value>
+               <bind match="dataRef" ref="$.ZTXT_DOC"/>
+               <desc>
+                  <text name="Annotation du schéma">Zone de 10 caractères</text>
+               </desc>
+            </field>
+            <draw h="0.211833in" name="SWIFT" w="25.358mm" x="75mm" y="155mm">
+               <ui>
+                  <textEdit>
+                     <margin/>
+                  </textEdit>
+               </ui>
+               <value>
+                  <exData contentType="text/html" xliff:rid="793421E2-F17C-47DD-BF4E-20CF39EEF812">
+                     <body xmlns="http://www.w3.org/1999/xhtml" xmlns:xfa="http://www.xfa.org/schema/xfa-data/1.0/" xfa:APIVersion="2.7.0.0"><p style="text-decoration:none;letter-spacing:0in">(SWIFT<span style="xfa-spacerun:yes"> </span><span style="text-decoration:none">Code<span style="xfa-spacerun:yes"> </span></span>)</p></body>
+                  </exData>
+               </value>
+               <font baselineShift="0pt" size="11pt" typeface="Times New Roman"/>
+               <margin bottomInset="0.5mm" leftInset="0.5mm" rightInset="0.5mm" topInset="1mm"/>
+               <para marginLeft="0pt" marginRight="0pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt"/>
+            </draw>
+            <field h="14mm" name="LV_LEGAL_TEXT" w="165mm" x="10mm" y="181mm">
+               <ui>
+                  <textEdit>
+                     <border presence="hidden">
+                        <?templateDesigner StyleID aped0?></border>
+                     <margin/>
+                  </textEdit>
+               </ui>
+               <font typeface="Arial"/>
+               <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+               <para vAlign="middle"/>
+               <caption reserve="0mm">
+                  <para vAlign="middle"/>
+               </caption>
+               <bind match="dataRef" ref="$.LV_LEGAL_TEXT"/>
+               <value>
+                  <text maxChars="255"/>
+               </value>
+               <desc>
+                  <text name="Schema Annotation">Char255</text>
+               </desc>
+            </field>
+            <?templateDesigner expand 1?></pageArea>
+         <?templateDesigner expand 1?></pageSet>
+      <subform layout="tb" w="185mm">
+         <subform columnWidths="144.93mm 39.893mm" layout="table" name="ZPOSTES_BSEG">
+            <subform id="overflowLeader_ID000041" layout="row" name="overflowLeader">
+               <draw h="10.419mm" name="Cellule 0">
+                  <ui>
+                     <textEdit>
+                        <margin/>
+                     </textEdit>
+                  </ui>
+                  <font baselineShift="0pt" size="11pt" typeface="Times New Roman" weight="bold"/>
+                  <para marginLeft="0pt" marginRight="0pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt" vAlign="middle"/>
+                  <margin bottomInset="0.5mm" leftInset="0.5mm" rightInset="0.5mm" topInset="0.5mm"/>
+                  <value>
+                     <text xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" xft-xliff:id="N1975" xliff:rid="N1975">Label</text>
+                  </value>
+                  <border>
+                     <edge/>
+                     <corner thickness="0.176mm"/>
+                     <edge presence="hidden"/>
+                     <edge/>
+                     <edge presence="hidden"/>
+                     <corner presence="hidden" thickness="0.176mm"/>
+                     <corner thickness="0.176mm"/>
+                     <corner presence="hidden" thickness="0.176mm"/>
+                  </border>
+               </draw>
+               <draw h="10.419mm" name="Cellule 3">
+                  <ui>
+                     <textEdit>
+                        <margin/>
+                     </textEdit>
+                  </ui>
+                  <font baselineShift="0pt" size="11pt" typeface="Times New Roman" weight="bold"/>
+                  <para hAlign="center" marginLeft="0pt" marginRight="0pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt" vAlign="middle"/>
+                  <margin bottomInset="0.5mm" leftInset="0.5mm" rightInset="0.5mm" topInset="0.5mm"/>
+                  <value>
+                     <text xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" xft-xliff:id="N2092" xliff:rid="N2092">Amount excl VAT</text>
+                  </value>
+                  <border>
+                     <edge/>
+                     <corner thickness="0.176mm"/>
+                     <edge presence="hidden"/>
+                     <edge/>
+                     <edge presence="hidden"/>
+                     <corner presence="hidden" thickness="0.176mm"/>
+                     <corner thickness="0.176mm"/>
+                     <corner presence="hidden" thickness="0.176mm"/>
+                  </border>
+               </draw>
+               <assist role="TH"/>
+               <bind match="none"/>
+               <?templateDesigner expand 1?></subform>
+            <subform id="DATA_ID" layout="row" name="DATA">
+               <field h="9.1182mm" name="SGTXT" w="62mm">
+                  <ui>
+                     <textEdit multiLine="1">
+                        <border presence="hidden">
+                           <?templateDesigner StyleID aped0?></border>
+                        <margin/>
+                     </textEdit>
+                  </ui>
+                  <font size="11pt" typeface="Times New Roman"/>
+                  <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+                  <para vAlign="middle"/>
+                  <bind match="dataRef" ref="SGTXT"/>
+                  <desc>
+                     <text name="Annotation du schéma">Texte du poste</text>
+                     <text name="Annotation du schéma">Texte du poste</text>
+                     <text name="Annotation du schéma">Texte du poste</text>
+                     <text name="Annotation du schéma">Texte du poste</text>
+                  </desc>
+                  <border>
+                     <edge presence="hidden"/>
+                     <corner presence="hidden" thickness="0.176mm"/>
+                  </border>
+                  <value>
+                     <text maxChars="50"/>
+                  </value>
+               </field>
+               <field h="9.1182mm" name="WRBTR" w="62mm" x="0mm" y="0.354333in">
+                  <ui>
+                     <numericEdit>
+                        <border presence="hidden">
+                           <?templateDesigner StyleID aped0?></border>
+                        <margin/>
+                     </numericEdit>
+                  </ui>
+                  <font size="11pt" typeface="Times New Roman"/>
+                  <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+                  <para hAlign="center" vAlign="middle"/>
+                  <value>
+                     <decimal leadDigits="11"/>
+                  </value>
+                  <caption reserve="0in">
+                     <para hAlign="center"/>
+                  </caption>
+                  <border>
+                     <edge presence="hidden"/>
+                     <corner presence="hidden" thickness="0.176mm"/>
+                  </border>
+                  <desc>
+                     <text name="Annotation du schéma">Montant en devise pièce</text>
+                     <text name="Annotation du schéma">Montant en devise pièce</text>
+                     <text name="Annotation du schéma">Montant en devise pièce</text>
+                     <text name="Annotation du schéma">Montant en devise pièce</text>
+                  </desc>
+                  <bind match="dataRef" ref="WRBTR">
+                     <picture>$z,zz9.99</picture>
+                  </bind>
+                  <format>
+                     <picture>Szzz,zz9.99</picture>
+                  </format>
+               </field>
+               <assist role="TR"/>
+               <bind match="dataRef" ref="DATA[*]"/>
+               <border>
+                  <edge presence="hidden"/>
+               </border>
+               <event activity="initialize">
+                  <script runAt="both"/>
+               </event>
+               <occur max="-1"/>
+               <?templateDesigner rowpattern first:1, next:1, firstcolor:f0f0f0, nextcolor:ffffff, apply:0?>
+               <?templateDesigner expand 1?></subform>
+            <bind match="dataRef" ref="$.FOLDER.ZPOSTES_BSEG"/>
+            <desc>
+               <text name="Annotation du schéma">Type de table pour interface ZFI_RFKORD</text>
+            </desc>
+            <break overflowLeader="overflowLeader"/>
+            <border>
+               <edge/>
+               <corner thickness="0.176mm"/>
+            </border>
+            <?templateDesigner rowpattern first:1, next:1, firstcolor:f0f0f0, nextcolor:ffffff, apply:0?>
+            <?templateDesigner expand 1?></subform>
+         <?templateDesigner ScriptInitializers initialize:lang=JavaScript;?>
+         <?templateDesigner expand 1?></subform>
+      <subform columnWidths="39.602mm 4.881mm 41.609mm 42.477mm 56.253mm" layout="table" name="Tableau1">
+         <border>
+            <edge presence="hidden"/>
+            <corner presence="hidden"/>
+         </border>
+         <subform id="Rangée d'en-tête_ID" layout="row" name="Rangéeden-tête">
+            <assist role="TH"/>
+            <draw colSpan="2" h="8.32mm" w="30mm">
+               <ui>
+                  <textEdit>
+                     <margin/>
+                  </textEdit>
+               </ui>
+               <font typeface="Myriad Pro"/>
+               <para vAlign="middle"/>
+               <value>
+                  <exData xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" contentType="text/html" xft-xliff:id="N2607" xliff:rid="N2607">
+                     <body xmlns="http://www.w3.org/1999/xhtml" xmlns:xfa="http://www.xfa.org/schema/xfa-data/1.0/" xfa:APIVersion="2.7.0.0"><p style="font-family:'Times New Roman';font-size:11pt;font-weight:bold;text-decoration:none;letter-spacing:0in">Currency</p></body>
+                  </exData>
+               </value>
+               <border>
+                  <edge/>
+                  <corner/>
+               </border>
+            </draw>
+            <draw h="8.32mm" name="Cellule 3" w="30mm">
+               <border>
+                  <edge/>
+                  <corner thickness="0.1778mm"/>
+               </border>
+               <ui>
+                  <textEdit>
+                     <margin/>
+                  </textEdit>
+               </ui>
+               <value>
+                  <text xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" xft-xliff:id="N2512" xliff:rid="N2512">Amount excl VAT</text>
+               </value>
+               <font baselineShift="0pt" size="11pt" typeface="Times New Roman" weight="bold"/>
+               <margin bottomInset="0.5mm" leftInset="0.5mm" rightInset="0.5mm" topInset="0.5mm"/>
+               <para hAlign="center" marginLeft="0pt" marginRight="0pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt" vAlign="middle"/>
+            </draw>
+            <draw h="8.32mm" name="Cellule 4" w="30mm">
+               <border>
+                  <edge/>
+                  <corner thickness="0.1778mm"/>
+               </border>
+               <ui>
+                  <textEdit>
+                     <margin/>
+                  </textEdit>
+               </ui>
+               <value>
+                  <text xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" xft-xliff:id="N2561" xliff:rid="N2561">VAT</text>
+               </value>
+               <font baselineShift="0pt" size="11pt" typeface="Times New Roman" weight="bold"/>
+               <margin bottomInset="0.5mm" leftInset="0.5mm" rightInset="0.5mm" topInset="0.5mm"/>
+               <para hAlign="center" marginLeft="0pt" marginRight="0pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt" vAlign="middle"/>
+            </draw>
+            <draw h="8.32mm" name="Cellule 5" w="30mm">
+               <border>
+                  <edge/>
+                  <corner thickness="0.1778mm"/>
+               </border>
+               <ui>
+                  <textEdit>
+                     <margin/>
+                  </textEdit>
+               </ui>
+               <value>
+                  <text xmlns:xft-xliff="http://www.xfa.org/schema/xfa-xliff/1.0/" xft-xliff:id="N2610" xliff:rid="N2610">Total net Amount</text>
+               </value>
+               <font baselineShift="0pt" size="11pt" typeface="Times New Roman" weight="bold"/>
+               <margin bottomInset="0.5mm" leftInset="0.5mm" rightInset="0.5mm" topInset="0.5mm"/>
+               <para hAlign="center" marginLeft="0pt" marginRight="0pt" spaceAbove="0pt" spaceBelow="0pt" textIndent="0pt" vAlign="middle"/>
+            </draw>
+            <border>
+               <edge presence="hidden"/>
+            </border>
+            <occur max="-1"/>
+            <?templateDesigner expand 1?></subform>
+         <subform layout="row" name="Rangée1">
+            <assist role="TR"/>
+            <field colSpan="2" minH="8.613mm" name="PSWSL" w="45mm">
+               <ui>
+                  <textEdit>
+                     <border presence="hidden">
+                        <?templateDesigner StyleID aped0?></border>
+                     <margin/>
+                  </textEdit>
+               </ui>
+               <font typeface="Arial"/>
+               <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+               <para vAlign="middle"/>
+               <caption reserve="0in">
+                  <para vAlign="middle"/>
+               </caption>
+               <bind match="dataRef" ref="$record.FOLDER1.ZHEADER_BSEG.PSWSL"/>
+               <value>
+                  <text maxChars="5"/>
+               </value>
+               <desc>
+                  <text name="Annotation du schéma">Texte du poste</text>
+                  <text name="Annotation du schéma">Devise de mise à jour pour soldes mensuels du grand livre</text>
+                  <text name="Annotation du schéma">Devise de mise à jour pour soldes mensuels du grand livre</text>
+                  <text name="Annotation du schéma">Devise de mise à jour pour soldes mensuels du grand livre</text>
+                  <text name="Annotation du schéma">Devise de mise à jour pour soldes mensuels du grand livre</text>
+                  <text name="Annotation du schéma">Devise de mise à jour pour soldes mensuels du grand livre</text>
+               </desc>
+               <border>
+                  <edge/>
+                  <corner/>
+               </border>
+            </field>
+            <field minH="8.613mm" name="SKFBT" w="40mm" x="0mm" y="0mm">
+               <ui>
+                  <numericEdit>
+                     <border presence="hidden">
+                        <?templateDesigner StyleID aped0?></border>
+                     <margin/>
+                  </numericEdit>
+               </ui>
+               <font size="11pt" typeface="Times New Roman"/>
+               <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+               <para hAlign="center" vAlign="middle"/>
+               <value>
+                  <decimal leadDigits="11"/>
+               </value>
+               <caption reserve="0in">
+                  <para hAlign="center"/>
+               </caption>
+               <format>
+                  <picture>Szzz,zz9.99</picture>
+               </format>
+               <desc>
+                  <text name="Annotation du schéma">Montant soumis à l'escompte (en devise pièce)</text>
+                  <text name="Annotation du schéma">Montant soumis à l'escompte (en devise pièce)</text>
+                  <text name="Annotation du schéma">Montant soumis à l'escompte (en devise pièce)</text>
+               </desc>
+               <bind match="dataRef" ref="$record.FOLDER1.ZHEADER_BSEG.SKFBT">
+                  <picture>Szzz,zz9.99</picture>
+               </bind>
+               <border>
+                  <edge/>
+                  <corner thickness="0.1778mm"/>
+               </border>
+            </field>
+            <field minH="8.613mm" name="WMWST" w="40mm" x="0mm" y="0mm">
+               <ui>
+                  <numericEdit>
+                     <border presence="hidden">
+                        <?templateDesigner StyleID aped0?></border>
+                     <margin/>
+                  </numericEdit>
+               </ui>
+               <font size="11pt" typeface="Times New Roman"/>
+               <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+               <para hAlign="center" vAlign="middle"/>
+               <value>
+                  <decimal leadDigits="11"/>
+               </value>
+               <caption reserve="0in">
+                  <para hAlign="center" vAlign="middle"/>
+               </caption>
+               <desc>
+                  <text name="Annotation du schéma">Montant TVA en devise pièce</text>
+                  <text name="Annotation du schéma">Montant TVA en devise pièce</text>
+                  <text name="Annotation du schéma">Montant TVA en devise pièce</text>
+               </desc>
+               <bind match="dataRef" ref="$record.FOLDER1.ZHEADER_BSEG.WMWST"/>
+               <border>
+                  <edge/>
+                  <corner thickness="0.1778mm"/>
+               </border>
+               <format>
+                  <picture>Szzz,zz9.99</picture>
+               </format>
+            </field>
+            <field minH="8.613mm" name="WRBTR" w="35mm" x="0mm" y="0mm">
+               <ui>
+                  <numericEdit>
+                     <border presence="hidden">
+                        <?templateDesigner StyleID aped0?></border>
+                     <margin/>
+                  </numericEdit>
+               </ui>
+               <font size="11pt" typeface="Times New Roman"/>
+               <margin bottomInset="1mm" leftInset="1mm" rightInset="1mm" topInset="1mm"/>
+               <para hAlign="center" vAlign="middle"/>
+               <value>
+                  <decimal leadDigits="11"/>
+               </value>
+               <caption reserve="0in">
+                  <para hAlign="center"/>
+               </caption>
+               <format>
+                  <picture>Szzz,zz9.99</picture>
+               </format>
+               <desc>
+                  <text name="Annotation du schéma">Montant en devise pièce</text>
+                  <text name="Annotation du schéma">Montant en devise pièce</text>
+                  <text name="Annotation du schéma">Montant en devise pièce</text>
+               </desc>
+               <bind match="dataRef" ref="$record.FOLDER1.ZHEADER_BSEG.WRBTR">
+                  <picture>Szzz,zz9.99</picture>
+               </bind>
+               <border>
+                  <edge/>
+                  <corner thickness="0.1778mm"/>
+               </border>
+            </field>
+            <border>
+               <edge presence="hidden"/>
+            </border>
+            <?templateDesigner expand 1?></subform>
+         <?templateDesigner rowpattern first:1, next:1, firstcolor:f0f0f0, nextcolor:ffffff, apply:0?>
+         <margin topInset="8mm"/>
+         <?templateDesigner expand 1?></subform>
+      <proto/>
+      <desc>
+         <text name="version">8.2.3.4195.1.572397.539339</text>
+      </desc>
+      <?templateDesigner expand 1?>
+      <?renderCache.subset "Arial" 0 0 ISO-8859-1 4 52 13 0003000600120033003D004400470048004A005100520057005B #/PZadegnotx?>
+      <?renderCache.subset "Times New Roman" 0 0 ISO-8859-1 4 136 34 0003000B000C001D00240025002600270029002B002C00300031003300360037003A0044004600470048004B004C004E004F00500051005200550056005700580059005C ():ABCDFHIMNPSTWacdehiklmnorstuvy?>
+      <?renderCache.subset "Times New Roman" 1 0 ISO-8859-1 4 96 24 0003001D00240026002F0033003700390044004500460048004E004F00500051005200530055005600570058005B005C :ACLPTVabceklmnoprstuxy?></subform>
+   <?templateDesigner DefaultLanguage FormCalc?>
+   <?templateDesigner DefaultRunAt client?>
+   <?acrobat JavaScript strictScoping?>
+   <?originalXFAVersion http://www.xfa.org/schema/xfa-template/2.6/?>
+   <?templateDesigner SaveTaggedPDF 1?>
+   <?templateDesigner SavePDFWithEmbeddedFonts 1?>
+   <?templateDesigner Grid show:1, snap:1, units:1, color:ff8080, origin:(0,0), interval:(125000,125000), objsnap:0, guidesnap:0, pagecentersnap:-2042156881?>
+   <?templateDesigner FormTargetVersion 26?>
+   <?templateDesigner Zoom 95?>
+   <?templateDesigner Rulers horizontal:1, vertical:1, guidelines:1, crosshairs:0?></template>
+<config xmlns="http://www.xfa.org/schema/xci/2.6/">
+   <agent name="designer">
+      <!--  [0..n]  -->
+      <destination>pdf</destination>
+      <pdf>
+         <!--  [0..n]  -->
+         <fontInfo/>
+         <taggedMode>custom</taggedMode>
+      </pdf>
+      <common>
+         <template>
+            <base>http://SV-DC-SAP199.eu.dior.fashion:8000/sap/bc/fp/form/layout/</base>
+         </template>
+      </common>
+   </agent>
+   <present>
+      <!--  [0..n]  -->
+      <pdf>
+         <!--  [0..n]  -->
+         <version>1.7</version>
+         <adobeExtensionLevel>1</adobeExtensionLevel>
+      </pdf>
+      <common>
+         <data>
+            <xsl>
+               <uri/>
+            </xsl>
+            <outputXSL>
+               <uri/>
+            </outputXSL>
+         </data>
+      </common>
+      <xdp>
+         <packets>*</packets>
+      </xdp>
+   </present>
+</config>
+<connectionSet xmlns="http://www.xfa.org/schema/xfa-connection-set/2.4/">
+   <xsdConnection dataDescription="data" name="ZFI_CORE_CUSTOM_INV">
+      <uri/>
+      <rootElement>data</rootElement>
+   </xsdConnection>
+   <?originalXFAVersion http://www.xfa.org/schema/xfa-connection-set/2.4/?></connectionSet>
+<xfa:datasets xmlns:xfa="http://www.xfa.org/schema/xfa-data/1.0/">
+   <xfa:data xfa:dataNode="dataGroup"/>
+   <dd:dataDescription xmlns:dd="http://ns.adobe.com/data-description/" dd:name="data">
+      <data>
+         <GRAPHIC/>
+         <HEADER/>
+         <ADDRESS/>
+         <ZTXT_DOC/>
+         <HEAD>
+            <LOGO/>
+            <HEADER/>
+            <BELNR/>
+            <KONTO/>
+            <ADRNR/>
+            <INLND/>
+         </HEAD>
+         <LV_FAEDT/>
+         <LS_ITEM>
+            <BLDAT/>
+            <WAERS/>
+         </LS_ITEM>
+         <ZKNA1>
+            <STCEG/>
+         </ZKNA1>
+         <T001>
+            <BUTXT/>
+         </T001>
+         <T012>
+            <BUKRS/>
+         </T012>
+         <LV_IBAN/>
+         <LV_TEXT1>
+            <TEXT1/>
+            <TEXT11/>
+         </LV_TEXT1>
+         <ZLSCH/>
+         <MWSKZ/>
+         <LV_STCEG/>
+         <MODE>
+            <TEXT1/>
+         </MODE>
+         <FOLDER>
+            <ZPOSTES_BSEG dd:minOccur="0">
+               <DATA dd:maxOccur="-1">
+                  <SGTXT/>
+                  <MENGE/>
+                  <MEINS/>
+                  <WRBTR/>
+               </DATA>
+            </ZPOSTES_BSEG>
+         </FOLDER>
+         <FOLDER1>
+            <ZHEADER_BSEG>
+               <SGTXT/>
+               <MENGE/>
+               <MEINS/>
+               <PSWSL/>
+               <SKFBT/>
+               <WMWST/>
+               <WRBTR/>
+            </ZHEADER_BSEG>
+         </FOLDER1>
+         <LV_SWIFT/>
+         <LV_LEGAL_TEXT/>
+         <LV_COMPNAME/>
+      </data>
+   </dd:dataDescription>
+</xfa:datasets>
+<localeSet xmlns="http://www.xfa.org/schema/xfa-locale-set/2.6/"/>
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 4.2.1-c041 52.337767, 2008/04/13-15:41:00        ">
+   <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+      <rdf:Description xmlns:xmp="http://ns.adobe.com/xap/1.0/" rdf:about="">
+         <xmp:MetadataDate>2014-02-19T13:28:20Z</xmp:MetadataDate>
+         <xmp:CreatorTool>Adobe LiveCycle Designer ES 9.0</xmp:CreatorTool>
+      </rdf:Description>
+      <rdf:Description xmlns:pdf="http://ns.adobe.com/pdf/1.3/" rdf:about="">
+         <pdf:Producer>Adobe LiveCycle Designer ES 9.0</pdf:Producer>
+      </rdf:Description>
+      <rdf:Description xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" rdf:about="">
+         <xmpMM:DocumentID>uuid:cb3d6ab3-98f7-4c88-a99e-788c9fae79f8</xmpMM:DocumentID>
+      </rdf:Description>
+      <rdf:Description xmlns:desc="http://ns.adobe.com/xfa/promoted-desc/" rdf:about="">
+         <desc:version rdf:parseType="Resource">
+            <rdf:value>8.2.3.4195.1.572397.539339</rdf:value>
+            <desc:ref>/template/subform[1]</desc:ref>
+         </desc:version>
+      </rdf:Description>
+   </rdf:RDF>
+</x:xmpmeta>
+<PDFSecurity xmlns="http://ns.adobe.com/xtd/" accessibleContent="1" change="1" contentCopy="1" documentAssembly="1" formFieldFilling="1" metadata="1" modifyAnnots="1" print="1" printHighQuality="1"/></xdp:xdp>

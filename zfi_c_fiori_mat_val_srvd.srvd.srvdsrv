@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for ZFI_C_FIORI_MAT_VAL'
+define service ZFI_C_FIORI_MAT_VAL_SRVD {
+  expose ZFI_C_FIORI_MAT_VAL;
+}

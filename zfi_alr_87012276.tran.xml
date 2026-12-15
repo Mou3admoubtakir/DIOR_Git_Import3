@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_TRAN" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <TSTC>
+    <TCODE>ZFI_ALR_87012276</TCODE>
+    <CINFO>Ag==</CINFO>
+   </TSTC>
+   <TSTCC>
+    <TCODE>ZFI_ALR_87012276</TCODE>
+    <S_WEBGUI>1</S_WEBGUI>
+    <S_WIN32>X</S_WIN32>
+    <S_PLATIN>X</S_PLATIN>
+   </TSTCC>
+   <TSTCT>
+    <SPRSL>E</SPRSL>
+    <TCODE>ZFI_ALR_87012276</TCODE>
+    <TTEXT>G/L Account Balances</TTEXT>
+   </TSTCT>
+   <TSTCP>
+    <TCODE>ZFI_ALR_87012276</TCODE>
+    <PARAM>/*START_REPORT D_SREPOVARI-REPORTTYPE=;D_SREPOVARI-REPORT=ZRFSSLD00;D_SREPOVARI-EXTDREPORT=;D_SREPOVARI-VARIANT=SAP&amp;MIN;D_SREPOVARI-NOSELSCRN=;</PARAM>
+   </TSTCP>
+   <I18N_TPOOL>
+    <TSTCT>
+     <SPRSL>1</SPRSL>
+     <TTEXT>总帐科目余额</TTEXT>
+    </TSTCT>
+    <TSTCT>
+     <SPRSL>3</SPRSL>
+     <TTEXT>G/L 계정잔액</TTEXT>
+    </TSTCT>
+    <TSTCT>
+     <SPRSL>D</SPRSL>
+     <TTEXT>Sachkontensalden</TTEXT>
+    </TSTCT>
+    <TSTCT>
+     <SPRSL>F</SPRSL>
+     <TTEXT>Soldes comptes généraux</TTEXT>
+    </TSTCT>
+    <TSTCT>
+     <SPRSL>I</SPRSL>
+     <TTEXT>Saldi conti Co.Ge.</TTEXT>
+    </TSTCT>
+    <TSTCT>
+     <SPRSL>J</SPRSL>
+     <TTEXT>総勘定元帳残高</TTEXT>
+    </TSTCT>
+    <TSTCT>
+     <SPRSL>M</SPRSL>
+     <TTEXT>總帳科目餘額</TTEXT>
+    </TSTCT>
+    <TSTCT>
+     <SPRSL>N</SPRSL>
+     <TTEXT>Grootboekrekeningsaldi</TTEXT>
+    </TSTCT>
+    <TSTCT>
+     <SPRSL>S</SPRSL>
+     <TTEXT>G/L Account Balances</TTEXT>
+    </TSTCT>
+   </I18N_TPOOL>
+  </asx:values>
+ </asx:abap>
+</abapGit>

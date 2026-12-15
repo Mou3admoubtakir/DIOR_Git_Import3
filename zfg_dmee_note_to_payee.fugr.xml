@@ -1,0 +1,241 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_FUGR" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <AREAT>DMEE: Service functions and templates</AREAT>
+   <INCLUDES>
+    <SOBJ_NAME>LZFG_DMEE_NOTE_TO_PAYEEF01</SOBJ_NAME>
+    <SOBJ_NAME>LZFG_DMEE_NOTE_TO_PAYEEF02</SOBJ_NAME>
+    <SOBJ_NAME>LZFG_DMEE_NOTE_TO_PAYEEF03</SOBJ_NAME>
+    <SOBJ_NAME>LZFG_DMEE_NOTE_TO_PAYEEF04</SOBJ_NAME>
+    <SOBJ_NAME>LZFG_DMEE_NOTE_TO_PAYEEF05</SOBJ_NAME>
+    <SOBJ_NAME>LZFG_DMEE_NOTE_TO_PAYEETOP</SOBJ_NAME>
+    <SOBJ_NAME>SAPLZFG_DMEE_NOTE_TO_PAYEE</SOBJ_NAME>
+   </INCLUDES>
+   <FUNCTIONS>
+    <item>
+     <FUNCNAME>Z_DMEE_NOTE_TO_PAYEE</FUNCNAME>
+     <SHORT_TEXT>DMEE: Template for exit function module</SHORT_TEXT>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>I_TREE_TYPE</PARAMETER>
+       <TYP>DMEE_TREETYPE_ABA</TYP>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>I_TREE_ID</PARAMETER>
+       <TYP>DMEE_TREEID_ABA</TYP>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>I_ITEM</PARAMETER>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>I_PARAM</PARAMETER>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>I_UPARAM</PARAMETER>
+      </RSIMP>
+     </IMPORT>
+     <EXPORT>
+      <RSEXP>
+       <PARAMETER>O_VALUE</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+      </RSEXP>
+      <RSEXP>
+       <PARAMETER>C_VALUE</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+      </RSEXP>
+      <RSEXP>
+       <PARAMETER>N_VALUE</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+      </RSEXP>
+      <RSEXP>
+       <PARAMETER>P_VALUE</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+      </RSEXP>
+     </EXPORT>
+     <TABLES>
+      <RSTBL>
+       <PARAMETER>I_TAB</PARAMETER>
+      </RSTBL>
+     </TABLES>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>I_TREE_TYPE</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>DMEE: tree type</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>I_TREE_ID</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>DMEE:  ID for a DMEE format tree</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>I_ITEM</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Record (type stored in IF_TYPE)</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>I_PARAM</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Parameter (type stored in IF_PARAM)</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>I_UPARAM</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>User parameter (type stored in PARAM_STRUC)</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>O_VALUE</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Output return value</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>C_VALUE</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Return value of type C</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>N_VALUE</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Return value of type N</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>P_VALUE</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Return value of type P</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>I_TAB</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Internal table (type stored in IF_TAB)</STEXT>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+   </FUNCTIONS>
+   <LONGTEXTS_Z_DMEE_NOTE_TO_PAYEE>
+    <item>
+     <DOKIL>
+      <ID>FU</ID>
+      <OBJECT>Z_DMEE_NOTE_TO_PAYEE</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>T</TYP>
+      <VERSION>0002</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00026</TXTLINES>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>Z_DMEE_NOTE_TO_PAYEE</TDNAME>
+      <TDID>FU</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00002</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U4</TDFORMAT>
+       <TDLINE>&amp;FUNCTIONALITY&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>This module serves as a template for creating an</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;DS:DE.DMEE_MP_EXIT_FUNC_ABA&gt;exit module&lt;/&gt; for the Data Medium Exchange</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Engine (DMEE).</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>The module receives as an input parameter exactly one data record that</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>the application-specific data-selection program passes to the DMEE</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Controller. The typing of this input data is dynamic and depends on the</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>particular tree type. Type information is stored in the tree type</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>definition table.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>You fill the export parameters according to the type setting in the</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>corresponding node of the format tree. This means that, for example, the</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>DMEE Controller uses the value of the export parameter C_VALUE if the</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>format-tree node has the type &lt;ZK&gt;character&lt;/&gt;.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U4</TDFORMAT>
+       <TDLINE>&amp;EXAMPLE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>According to the tree type defintion, the following typing applies to</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>the tree type PAYM (payment medium):</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>I_ITEM has the type DMEE_PAYM_IF_TYPE. It contains the components FPAYH,</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>FPAYHX und FPAYP. Note that the DMEE Controller is called for each FPAYP</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>record.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>I_PARAM is not used.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>I_UPARAM is filled only if there is a format-specific structure for the</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>format.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>I_TAB has the type DMEE_PAYM_IF_TAB. It contains the note to payee</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>texts.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U4</TDFORMAT>
+       <TDLINE>&amp;HINTS&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U4</TDFORMAT>
+       <TDLINE>&amp;FURTHER_SOURCES_OF_INF&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS_Z_DMEE_NOTE_TO_PAYEE>
+  </asx:values>
+ </asx:abap>
+</abapGit>

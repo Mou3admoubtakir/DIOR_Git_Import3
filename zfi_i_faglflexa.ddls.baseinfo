@@ -1,0 +1,8 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZALLCA015T_01",
+      "FGLV_FAGLFLEXA"
+    ]
+  }
+}

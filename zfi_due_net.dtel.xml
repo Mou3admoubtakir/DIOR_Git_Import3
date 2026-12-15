@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZFI_DUE_NET</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>XFELD</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>12</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>ADue Net</DDTEXT>
+    <REPTEXT>Due Net</REPTEXT>
+    <SCRTEXT_S>Due Net</SCRTEXT_S>
+    <SCRTEXT_M>Due Net</SCRTEXT_M>
+    <SCRTEXT_L>Due Net</SCRTEXT_L>
+    <APPLCLASS>AB</APPLCLASS>
+    <DTELMASTER>D</DTELMASTER>
+    <DEFFDNAME>INTERN_ORD</DEFFDNAME>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>1</LANGU>
+    <LANGU>3</LANGU>
+    <LANGU>D</LANGU>
+    <LANGU>F</LANGU>
+    <LANGU>I</LANGU>
+    <LANGU>J</LANGU>
+    <LANGU>M</LANGU>
+    <LANGU>N</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>1</DDLANGUAGE>
+     <DDTEXT>内部订单</DDTEXT>
+     <REPTEXT>成本订单</REPTEXT>
+     <SCRTEXT_S>成本订单</SCRTEXT_S>
+     <SCRTEXT_M>内部订单</SCRTEXT_M>
+     <SCRTEXT_L>内部订单</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>3</DDLANGUAGE>
+     <DDTEXT>내부 오더</DDTEXT>
+     <REPTEXT>원가 오더</REPTEXT>
+     <SCRTEXT_S>원가 오더</SCRTEXT_S>
+     <SCRTEXT_M>내부오더</SCRTEXT_M>
+     <SCRTEXT_L>내부 오더</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Due Net</DDTEXT>
+     <REPTEXT>Due Net</REPTEXT>
+     <SCRTEXT_S>Due Net</SCRTEXT_S>
+     <SCRTEXT_M>Due Net</SCRTEXT_M>
+     <SCRTEXT_L>Due Net</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>F</DDLANGUAGE>
+     <DDTEXT>Dû net</DDTEXT>
+     <REPTEXT>Dû net</REPTEXT>
+     <SCRTEXT_S>Dû net</SCRTEXT_S>
+     <SCRTEXT_M>Dû net</SCRTEXT_M>
+     <SCRTEXT_L>Dû net</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Ordine interno</DDTEXT>
+     <REPTEXT>Ordine costi</REPTEXT>
+     <SCRTEXT_S>Ord. costi</SCRTEXT_S>
+     <SCRTEXT_M>Ordine interno</SCRTEXT_M>
+     <SCRTEXT_L>Ordine interno</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>J</DDLANGUAGE>
+     <DDTEXT>内部指図</DDTEXT>
+     <REPTEXT>内部指図</REPTEXT>
+     <SCRTEXT_S>内部指図</SCRTEXT_S>
+     <SCRTEXT_M>内部指図</SCRTEXT_M>
+     <SCRTEXT_L>内部指図</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>M</DDLANGUAGE>
+     <DDTEXT>內部訂單</DDTEXT>
+     <REPTEXT>成本訂單</REPTEXT>
+     <SCRTEXT_S>成本訂單</SCRTEXT_S>
+     <SCRTEXT_M>內部訂單</SCRTEXT_M>
+     <SCRTEXT_L>內部訂單</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>N</DDLANGUAGE>
+     <DDTEXT>Interne order</DDTEXT>
+     <REPTEXT>Kostenorder</REPTEXT>
+     <SCRTEXT_S>Kost.order</SCRTEXT_S>
+     <SCRTEXT_M>Interne order</SCRTEXT_M>
+     <SCRTEXT_L>Interne order</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Orden CO</DDTEXT>
+     <REPTEXT>Ord.costes</REPTEXT>
+     <SCRTEXT_S>Ord.costes</SCRTEXT_S>
+     <SCRTEXT_M>Orden CO</SCRTEXT_M>
+     <SCRTEXT_L>Orden CO</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

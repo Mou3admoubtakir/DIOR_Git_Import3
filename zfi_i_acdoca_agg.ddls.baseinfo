@@ -1,0 +1,14 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "I_COMPANYCODE",
+      "I_MATERIAL",
+      "ZFI_I_ACDOCA_CALC",
+      "ZFI_I_ACDOCA_SEL"
+    ],
+    "ASSOCIATED": [
+      "I_COMPANYCODE",
+      "I_MATERIAL"
+    ]
+  }
+}
